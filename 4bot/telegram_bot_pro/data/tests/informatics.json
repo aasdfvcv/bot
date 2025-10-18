@@ -1,0 +1,2151 @@
+{
+  "Санау жүйелері": [
+    {
+      "question": "17₁₀ санын сегіздік санау жүйесіне аударыңыз.",
+      "answer": "21₈",
+      "options": [
+        "17₈",
+        "21₈",
+        "11₈",
+        "25₈"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "94₁₀ санын он алтылық санау жүйесіне аударыңыз.",
+      "answer": "5E₁₆",
+      "options": [
+        "94₁₆",
+        "4F₁₆",
+        "E5₁₆",
+        "5E₁₆"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "370₁₀ санын екілік санау жүйесіне аударыңыз.",
+      "answer": "101110010₂",
+      "options": [
+        "110110100₂",
+        "11100010₂",
+        "101110010₂",
+        "10110110₂"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "24₈ санын екілік санау жүйесіне аударыңыз.",
+      "answer": "10100₂",
+      "options": [
+        "11000₂",
+        "10010₂",
+        "10100₂",
+        "010101₂"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "107₈ санын ондық санау жүйесіне аударыңыз.",
+      "answer": "71₁₀",
+      "options": [
+        "87₁₀",
+        "107₁₀",
+        "57₁₀",
+        "71₁₀"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "55₈ санын он алтылық санау жүйесіне аударыңыз.",
+      "answer": "2D₁₆",
+      "options": [
+        "2D₁₆",
+        "D2₁₆",
+        "37₁₆",
+        "55₁₆"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "011000₂ санын ондық санау жүйесіне аударыңыз.",
+      "answer": "24₁₀",
+      "options": [
+        "12₁₀",
+        "24₁₀",
+        "30₁₀",
+        "48₁₀"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "111010101₂ санын он алтылық санау жүйесіне аударыңыз.",
+      "answer": "1D5₁₆",
+      "options": [
+        "1F5₁₆",
+        "1D5₁₆",
+        "725₁₆",
+        "A51₁₆"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "111110101₂ санын сегіздік санау жүйесіне аударыңыз.",
+      "answer": "765₈",
+      "options": [
+        "1F5₈",
+        "567₈",
+        "765₈",
+        "775₈"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "4F₁₆ санын сегіздік санау жүйесіне аударыңыз.",
+      "answer": "117₈",
+      "options": [
+        "77₈",
+        "237₈",
+        "417₈",
+        "117₈"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "7A₁₆ санын ондық санау жүйесіне аударыңыз.",
+      "answer": "122₁₀",
+      "options": [
+        "122₁₀",
+        "710₁₀",
+        "176₁₀",
+        "124₁₀"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "13CD₁₆ санын екілік санау жүйесіне аударыңыз.",
+      "answer": "0001001111001101₂",
+      "options": [
+        "1100111010011₂",
+        "1001111001101₂",
+        "0010011111100110₂",
+        "0001001111001101₂"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "0.1₈ санын ондық санау жүйесіне аударыңыз.",
+      "answer": "0.125₁₀",
+      "options": [
+        "0.8₁₀",
+        "0.125₁₀",
+        "1.0₁₀",
+        "0.1₁₀"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "0.25₁₀ санын он алтылық санау жүйесіне аударыңыз.",
+      "answer": "0.4₁₆",
+      "options": [
+        "0.4₁₆",
+        "0.2₁₆",
+        "0.F₁₆",
+        "0.25₁₆"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "0.75₁₀ санын сегіздік санау жүйесіне аударыңыз.",
+      "answer": "0.6₈",
+      "options": [
+        "0.3₈",
+        "0.7₈",
+        "0.6₈",
+        "0.5₈"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "111.011₂ санын сегіздік санау жүйесіне аударыңыз.",
+      "answer": "7.3₈",
+      "options": [
+        "3.7₈",
+        "7.3₈",
+        "7.6₈",
+        "6.3₈"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "10111.01₂ санын он алтылық санау жүйесіне аударыңыз.",
+      "answer": "17.4₁₆",
+      "options": [
+        "B.4₁₆",
+        "17.2₁₆",
+        "23.2₁₆",
+        "17.4₁₆"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "4A.1₁₆ санын сегіздік санау жүйесіне аударыңыз.",
+      "answer": "112.04₈",
+      "options": [
+        "112.2₈",
+        "112.04₈",
+        "410.04₈",
+        "222.1₈"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "1D.3₁₆ санын екілік санау жүйесіне аударыңыз.",
+      "answer": "11101.0011₂",
+      "options": [
+        "11101.0011₂",
+        "11101.11₂",
+        "11011.0011₂",
+        "11110.011₂"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "6ₓ+39ₓ*2ₓ=78ₓ теңдеуінің санау жүйесінің негізін (x) табыңыз.",
+      "answer": "16",
+      "options": [
+        "10",
+        "8",
+        "16",
+        "9"
+      ],
+      "correct": 2
+    }
+  ],
+  "Ақпаратты өлшеу": [
+    {
+      "question": "'ИНФОРМАТИКА 50/50' сөзінде қанша бит бар (тыныс белгілері мен бос орындар есептеледі)?",
+      "answer": "136 бит",
+      "options": [
+        "128 бит",
+        "136 бит",
+        "68 бит",
+        "17 бит"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "76 беттік кітаптың әр бетінде 27 жол, әрбір жолда 112 символ бар. Кітаптағы ақпарат көлемін байтпен анықтаңыз.",
+      "answer": "229 824 байт",
+      "options": [
+        "229 824 байт",
+        "225 Кбайт",
+        "215 Кбайт",
+        "229 824 бит"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "7 Мбайт ақпарат 105 Кбайт ақпараттан неше есе артық?",
+      "answer": "≈ 68.3 есе",
+      "options": [
+        "7 есе",
+        "≈ 68.3 есе",
+        "15 есе",
+        "1024 есе"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "570 беттен тұратын кітаптың бір бетінде 90 символдан тұратын 45 жол бар. Осы кітап 256 Мбайт флэш жадында қандай бөлігін алатынын табыңыз.",
+      "answer": "0.0085",
+      "options": [
+        "0.05",
+        "0.85",
+        "2.2",
+        "0.0085"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Әрқайсысы 8 байтпен кодталатын 1080х720 пиксельден тұратын фотосурет көлемін есептеңіз.",
+      "answer": "6 220 800 байт",
+      "options": [
+        "777 600 байт",
+        "49 766 400 бит",
+        "6 220 800 байт",
+        "6.2 Мбайт"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "32 символдан тұратын хабар 128 символдық алфавитпен жазылған. Ақпарат мөлшерін анықтаңыз.",
+      "answer": "224 бит",
+      "options": [
+        "224 бит",
+        "256 бит",
+        "28 байт",
+        "32 байт"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Компьютерде терілген 150 беттік кітаптың әр бетінде 35 жол, әр жолында 40 символ бар. Егер алфавит қуаттылығы 32 болса, кітаптағы ақпарат мөлшерін анықтаңыз.",
+      "answer": "1 050 000 бит",
+      "options": [
+        "210 000 байт",
+        "1 050 000 бит",
+        "131 250 байт",
+        "8 400 000 бит"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Алфавит қуаттылығы 256 символ, ақпарат көлемі 3 Мбайт болса, мәтіндегі символ санын анықтаңыз.",
+      "answer": "3 145 728",
+      "options": [
+        "768",
+        "3 000 000",
+        "3 145 728",
+        "24 000 000"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "4 беттен, әр бетінде 20 жолдан, әр жолда 35 символдан тұратын хабарламаның ақпарат көлемі 700 байт болса, алфавиттің қуаттылығын табыңыз.",
+      "answer": "4",
+      "options": [
+        "16",
+        "8",
+        "2",
+        "4"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Ақпараттық көлемі 2 Кбайт болатын хабар 1024 символдан тұрады. Бір символдың ақпараттық салмағын анықтаңыз.",
+      "answer": "16 бит",
+      "options": [
+        "2 бит",
+        "32 бит",
+        "16 бит",
+        "8 бит"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Сіздің хабарламаңыз 200 таңбадан тұрады. Егер әр таңба 32 таңбадан тұратын алфавитпен кодталған болса, хабарламадағы ақпарат көлемі қандай?",
+      "answer": "1000 бит",
+      "options": [
+        "1000 бит",
+        "200 байт",
+        "800 бит",
+        "125 байт"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Сіздің хабарламаңыз 300 таңбадан тұрады. Егер әр таңба 4 таңбадан тұратын алфавитпен кодталған болса, хабарламадағы ақпарат көлемін анықтаңыз.",
+      "answer": "600 бит",
+      "options": [
+        "75 байт",
+        "300 бит",
+        "600 бит",
+        "1200 бит"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Сіздің хабарламаңыз 800 таңбадан тұрады. Егер әр таңба 8 таңбадан тұратын алфавитпен кодталған болса, хабарламадағы ақпарат көлемін анықтаңыз.",
+      "answer": "2400 бит",
+      "options": [
+        "6400 бит",
+        "800 бит",
+        "300 байт",
+        "2400 бит"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Кітаптың 120 беті бар. Әр бетте 50 жол, әр жолда 80 символ бар. Кітаптағы ақпарат көлемін анықтаңыз.",
+      "answer": "480 000 байт",
+      "options": [
+        "480 Кбайт",
+        "4.8 Мбайт",
+        "480 000 байт",
+        "3 840 000 байт"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "64 символдық алфавиттің көмегімен жазылған хабар 50 символдан тұрады. Хабардың ақпараттық көлемін анықтаңыз.",
+      "answer": "300 бит",
+      "options": [
+        "37.5 байт",
+        "300 бит",
+        "50 байт",
+        "3200 бит"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Хабардың ақпараттық көлемі 2.5 Мбайт. Алфавиттің қуаттылығы 1024. Хабардағы символ санын анықтаңыз.",
+      "answer": "2 097 152",
+      "options": [
+        "2 097 152",
+        "2 500 000",
+        "262 144",
+        "2 560"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "16 символдық алфавитте 20 символдан тұратын хабардың ақпараттық көлемін анықтаңыз.",
+      "answer": "80 бит",
+      "options": [
+        "10 байт",
+        "320 бит",
+        "80 бит",
+        "20 байт"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Ақпараттық көлемі 2 Кбайт болатын хабар 1024 символдан тұрады. Символдың ақпараттық салмағын анықтаңыз.",
+      "answer": "16 бит",
+      "options": [
+        "2 байт",
+        "128 бит",
+        "8 бит",
+        "16 бит"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "40 Мбайтты байтпен өрнектеңіз.",
+      "answer": "41 943 040 байт",
+      "options": [
+        "40 960 байт",
+        "40 000 000 байт",
+        "320 000 000 байт",
+        "41 943 040 байт"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Хабардың көлемі 3 Кбайт. Символдың ақпараттық көлемі 32 бит болса, хабардағы символ санын анықтаңыз.",
+      "answer": "768",
+      "options": [
+        "768",
+        "96",
+        "3072",
+        "24 576"
+      ],
+      "correct": 0
+    }
+  ],
+  "Шартты операторлар (Python)": [
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "num = 4\nif num % 2 == 0:\n    print(\"1\")\nelse:\n    print(\"-1\")",
+            "options": ["2", "1", "-1", "Дұрыс жауабы жоқ"],
+            "answer": "1"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "num = -5\nif num > 0:\n    print(\"1\")\nelif num < 0:\n    print(\"-1\")\nelse:\n    print(\"0\")",
+            "options": ["1", "-1", "0", "Дұрыс жауабы жоқ"],
+            "answer": "-1"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "a = 10\nb = 20\nif a > b:\n    print(a)\nelse:\n    print(b)",
+            "options": ["20", "10", "None", "Дұрыс жауабы жоқ"],
+            "answer": "20"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "year = 2024\nif (year % 4 == 0 and year % 100 != 0) or year % 400 == 0:\n    print(\"1\")\nelse:\n    print(\"-1\")",
+            "options": ["2024", "1", "-1", "Дұрыс жауабы жоқ"],
+            "answer": "1"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "score = 85\nif score >= 90:\n    print(\"1\")\nelif score >= 70:\n    print(\"11\")\nelif score >= 50:\n    print(\"111\")\nelse:\n    print(\"1111\")",
+            "options": ["1", "111", "11", "1111"],
+            "answer": "11"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "a = 1\nb = -3\nc = 2\nd = b**2 - 4*a*c\nif d > 0:\n    print(\"2\")\nelif d == 0:\n    print(\"1\")\nelse:\n    print(\"0\")",
+            "options": ["1", "0", "2", "Дұрыс жауабы жоқ"],
+            "answer": "2"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "num = 1234\nif 1000 <= num <= 9999:\n    print(\"4\")\nelse:\n    print(\"-4\")",
+            "options": ["4", "-4", "1234", "Дұрыс жауабы жоқ"],
+            "answer": "4"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "a, b, c = 5, 6, 10\nif a + b > c and a + c > b and b + c > a:\n    print(\"1\")\nelse:\n    print(\"-1\")",
+            "options": ["-1", "1", "11", "Дұрыс жауабы жоқ"],
+            "answer": "1"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "char = 'a'\nif char.lower() in \"aeiou\":\n    print(\"1\")\nelse:\n    print(\"-1\")",
+            "options": ["-1", "a", "1", "Дұрыс жауабы жоқ"],
+            "answer": "1"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "a, b, c = 3, 1, 2\nif a > b:\n    a, b = b, a\nif b > c:\n    b, c = c, b\nif a > b:\n    a, b = b, a\nprint(a, b, c)",
+            "options": ["2 3 1", "1 2 3", "3 2 1", "1 3 2"],
+            "answer": "1 2 3"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "hour = 16\nif 5 <= hour <= 11:\n    print(\"1\")\nelif 12 <= hour <= 17:\n    print(\"11\")\nelif 18 <= hour <= 22:\n    print(\"111\")\nelse:\n    print(\"1111\")",
+            "options": ["1", "111", "1111", "11"],
+            "answer": "11"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "s1 = \"hello\"\ns2 = \"world!\"\nif len(s1) > len(s2):\n    print(\"s1\")\nelif len(s1) < len(s2):\n    print(\"s2\")\nelse:\n    print(\"=\")",
+            "options": ["=", "s1", "s2", "6"],
+            "answer": "s2"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "a, b, c = 60, 60, 60\nif a + b + c == 180:\n    if a == 90 or b == 90 or c == 90:\n        print(\"0\")\n    elif a > 90 or b > 90 or c > 90:\n        print(\"1\")\n    else:\n        print(\"2\")\nelse:\n    print(\"3\")",
+            "options": ["2", "0", "1", "3"],
+            "answer": "2"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "char = '#'\nif char.isalpha():\n    if char.islower():\n        print(\"low\")\n    else:\n        print(\"up\")\nelif char.isdigit():\n    print(\"num\")\nelse:\n    print(\"symb\")",
+            "options": ["low", "symb", "num", "up"],
+            "answer": "symb"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "temperature = 25\nif 0 <= temperature <= 100:\n    if 20 <= temperature <= 30:\n        print(\"ideal\")\n    else:\n        print(\"available\")\nelse:\n    print(\"dangerous\")",
+            "options": ["ideal", "available", "dangerous", "temperature"],
+            "answer": "ideal"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "x = 15\nif x > 0 and x <= 10:\n    print(1)\nelif x > 10 and x <= 20:\n    print(2)\nelse:\n    print(3)",
+            "options": ["1", "2", "3", "Дұрыс жауабы жоқ"],
+            "answer": "2"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "password = \"admin123\"\nif len(password) >= 8 and \"@\" in password:\n    print(1)\nelif len(password) >= 8:\n    print(2)\nelse:\n    print(3)",
+            "options": ["1", "2", "3", "4"],
+            "answer": "2"
+        },
+        {
+            "question": "Төмендегі кодтың нәтижесі қандай болады?",
+            "code": "day = \"сейсенбі\"\nif day in [\"дүйсенбі\", \"жексенбі\", \"жұма\"] or day == \"сенбі\":\n    print(1)\nelif day in [\"бейсенбі\", \"сәрсенбі\"]:\n    print(2)\nelse:\n    print(3)",
+            "options": ["1", "2", "3", "Дұрыс жауабы жоқ"],
+            "answer": "3"
+        },
+        {
+            "question": "Логикалық амалдар (and, or, not) көмегімен бірнеше қарапайым шартты біріктіру арқылы жасалған шарт қалай аталады?",
+            "options": ["Кірістірілген шарт", "Құрамды шарт", "Қарапайым шарт", "Циклдік шарт"],
+            "answer": "Құрамды шарт"
+        },
+        {
+            "question": "Шарт тексеру операторының ішінде екінші шарт тексеру операторы қолданылса, бұл қалай аталады?",
+            "options": ["Құрамды шарт", "Циклдік шарт", "Кірістірілген шарт тексеру", "Реттік шарт"],
+            "answer": "Кірістірілген шарт тексеру"
+        }
+    ],
+    "For циклі (Python)": [
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "for i in range(10):\n    print(i % 2, end='-')",
+      "options": ["2-0-2-0-2-0-2-0-2-0-", "0-1-2-3-4-5-6-7-8-9-", "1-0-1-0-1-0-1-0-1-0-", "0-1-0-1-0-1-0-1-0-1-"],
+      "answer": "0-1-0-1-0-1-0-1-0-1-"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "for i in range(0, 8):\n    if i % 2 == 0:\n        print(i + 3, end=' ')",
+      "options": ["3 5 7 9", "3 4 5 6 7 8 9 10", "0 2 4 6", "6 8 10 12"],
+      "answer": "3 5 7 9"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "for z in range(0, 7, 2):\n    print(z + z, end=' ')",
+      "options": ["0 2 4 6", "0 6 12 18", "0 4 8 12", "0 8 16 24"],
+      "answer": "0 4 8 12"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "for i in range(21, 10, -3):\n    print(i, end=' ')",
+      "options": ["21 20 19 18", "21 18 15 12", "21 18 16 13", "12 15 18 21"],
+      "answer": "21 18 15 12"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "for j in range(11, 34, 8):\n    if j % 2 == 0:\n        print(j, end=' ')",
+      "options": ["18 20 26", "11 19 27", "12 20 28", "Ештеңе шықпайды"],
+      "answer": "Ештеңе шықпайды"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "for j in range(-15, 22, 3):\n    if j % 2 == 0 and j > 0:\n        print(j, end=' ')",
+      "options": ["6 12 18", "0 6 12 18", "-12 -6 0 6 12 18", "3 9 15 21"],
+      "answer": "6 12 18"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "a = [0, 14, -15, 20, 22, 10]\nfor zzz in a:\n    if zzz % 2 == 0:\n        print(zzz, end=' ')",
+      "options": ["14 20 22 10", "0 14 -15 20 22 10", "0 14 20 22 10", "0 20 10"],
+      "answer": "0 14 20 22 10"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "a = [0, 14, -15, 20, 22, 10, -45, -101, 101]\nfor qqq in a:\n    if qqq % 2 == 1 and qqq > 0:\n        print(qqq, end=' ')",
+      "options": ["-101 101", "-15 -45 -101 101", "101", "14 20 22 10 101"],
+      "answer": "101"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "text = \"hello97\"\nfor i in text:\n    print(i, end='!')",
+      "options": ["h-e-l-l-o-9-7", "h!e!l!l!o!", "hello97!", "h!e!l!l!o!9!7!"],
+      "answer": "h!e!l!l!o!9!7!"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "text = \"salem1294@adgWL\"\nfor i in text:\n    if i.isalpha() and i.isupper():\n        print(i, end='*')",
+      "options": ["W*L*", "W*", "WL", "Дұрыс жауабы жоқ"],
+      "answer": "W*"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "text = \"salem1294@adgWL\"\nfor i in text:\n    if i.isdigit():\n        print(i, end='.')",
+      "options": ["1.2.9.4", "1.2.9.4.", "1294.", "1,2,9,4,"],
+      "answer": "1.2.9.4."
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "let = \"abcdababdbadbad\"\ncount = 0\nfor i in let:\n    if i == 'a':\n        count += 1\nprint(count)",
+      "options": ["4", "6", "5", "7"],
+      "answer": "5"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "a = [11, -21, 0, 11, 45, 0]\nb = []\nfor i in a:\n    if i not in b:\n        b.append(i)\nprint(b)",
+      "options": ["[11, 0, 45]", "[11, -21, 0]", "[11, -21, 0, 11, 45]", "[11, -21, 0, 45]"],
+      "answer": "[11, -21, 0, 45]"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "words = [\"qq\", \"dw\", \"old\", \"mzx\", \"10\", \"apple\", \"ast\"]\nfor i in words:\n    if i[0] == 'a':\n        words[0] = 'new'\nprint(words)",
+      "options": ["['new', 'dw', 'old', 'mzx', '10', 'apple', 'ast']", "['qq', 'dw', 'old', 'mzx', '10', 'apple', 'ast']", "['new', 'dw', 'old', 'mzx', '10', 'ast']", "['new', 'dw', 'old', 'mzx', '10', 'apple', 'ast', 'long']"],
+      "answer": "['new', 'dw', 'old', 'mzx', '10', 'apple', 'ast']"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "a = ['words', 'sentences', 'informatics', 'kazakhstan', 'country']\nfor i in a:\n    if len(i) > 5:\n        print('zxc')\n    elif len(i) > 8:\n        print('asd')\n    else:\n        print('qqq')",
+      "options": ["qqq zxc zxc zxc zxc", "zxc zxc zxc zxc zxc", "zxc asd asd zxc qqq", "qqq qqq zxc zxc qqq"],
+      "answer": "qqq zxc zxc zxc zxc"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "string = \"hello world\"\nvowels = \"aeiou\"\ncount = 0\nfor char in string:\n    if char in vowels:\n        count += 1\nprint(count)",
+      "options": ["3", "4", "5", "2"],
+      "answer": "3"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "number = 29\nis_prime = True\nfor i in range(2, int(number**0.5) + 1):\n    if number % i == 0:\n        is_prime = False\n        break\nif is_prime and number > 1:\n    print('1')\nelse:\n    print('0')",
+      "options": ["0", "1", "False", "True"],
+      "answer": "1"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "n = 10\nfibonacci = [0, 1]\nfor i in range(2, n):\n    next_num = fibonacci[-1] + fibonacci[-2]\n    fibonacci.append(next_num)\nprint(fibonacci)",
+      "options": ["[0, 1, 2, 3, 5, 8, 13, 21, 34, 55]", "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]", "[0, 1, 1, 3, 5, 9, 15, 24, 39, 63]", "[1, 1, 2, 3, 5, 8, 13, 21, 34]"],
+      "answer": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]"
+    },
+    {
+      "question": "For циклінің дұрыс сипаттамасын таңдаңыз.",
+      "options": ["Шартты, орындалу саны белгісіз цикл", "Параметрлі, орындалу саны белгілі цикл", "Шартты тексеру операторы", "Мәліметтерді енгізу функциясы"],
+      "answer": "Параметрлі, орындалу саны белгілі цикл"
+    },
+    {
+      "question": "`range()` функциясы максималды неше аргумент қабылдай алады?",
+      "options": ["1", "2", "3", "Шексіз"],
+      "answer": "3"
+    }
+  ],
+  "While циклі (Python)": [
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "i = 1\nwhile i <= 10:\n    print(i, end=' ')\n    i += 1",
+      "options": ["1 2 3 4 5 6 7 8 9 10", "1 2 3 4 5 6 7 8 9", "2 3 4 5 6 7 8 9 10", "1 2 3 4 5 6 7 8 9 10 11"],
+      "answer": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "i = 1\ntotal = 0\nwhile i <= 13:\n    total += i\n    i += 1\nprint(total)",
+      "options": ["78", "85", "91", "105"],
+      "answer": "91"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "i = 1\nwhile i <= 20:\n    if i % 2 == 0:\n        print(i, end='!')\n    i += 1",
+      "options": ["2!4!6!8!10!12!14!16!18!", "1!3!5!7!9!11!13!15!17!19!", "2!4!6!8!10!", "2!4!6!8!10!12!14!16!18!20!"],
+      "answer": "2!4!6!8!10!12!14!16!18!20!"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "number = 1234\ntotal = 0\nwhile number > 0:\n    total += number % 10\n    number //= 10\nprint(total)",
+      "options": ["8", "12", "6", "10"],
+      "answer": "10"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "number = 13\ni = 2\nis_prime = True\nwhile i <= int(number**0.5):\n    if number % i == 0:\n        is_prime = False\n        break\n    i += 1\nif is_prime and number > 1:\n    print(0)\nelse:\n    print(1)",
+      "options": ["False", "1", "0", "Дұрыс жауабы жоқ"],
+      "answer": "0"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "n = 5\nfactorial = 1\nwhile n > 0:\n    factorial *= n\n    n -= 1\nprint(factorial)",
+      "options": ["120", "20", "60", "720"],
+      "answer": "120"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "number = 1234\nwhile number > 0:\n    print(number % 10, end=\"\")\n    number //= 10",
+      "options": ["4312", "432", "4321", "1234"],
+      "answer": "4321"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "i = 1\ntotal = 0\nwhile i <= 8:\n    if i % 2 != 0:\n        total += i\n    i += 1\nprint(total)",
+      "options": ["15", "16", "20", "12"],
+      "answer": "16"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "a, b = 0, 1\ncount = 0\nwhile count < 10:\n    print(a, end=\" \")\n    a, b = b, a + b\n    count += 1",
+      "options": ["0 1 1 2 3 5 7 10 17 27", "1 1 2 3 5 8 13 21 34 55", "0 1 1 2 3 5 8 13 21 34", "0 1 2 3 5 8 13 21 34 55"],
+      "answer": "0 1 1 2 3 5 8 13 21 34"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "number = 121\ntemp = number\nreverse = 0\nwhile temp > 0:\n    reverse = reverse * 10 + temp % 10\n    temp //= 10\nif reverse == number:\n    print(\"palindrom\")\nelse:\n    print(\"palindrom emes\")",
+      "options": ["palindrom", "palindrom emes", "TypeError", "Error reverse"],
+      "answer": "palindrom"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "number = 36\ni = 1\nwhile i <= number:\n    if number % i == 0:\n        print(i, end=' ')\n    i += 1",
+      "options": ["1 2 4 6 12 18 36", "1 2 3 4 6 9 12 18 36", "2 3 6 9 18 36", "1 3 6 12 36"],
+      "answer": "1 2 3 4 6 9 12 18 36"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "string = \"hello\"\ni = len(string) - 1\nwhile i >= 0:\n    print(string[i], end=\"\")\n    i -= 1",
+      "options": ["hello", "loleh", "olleh", "oellh"],
+      "answer": "olleh"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "number = 19\nbinary = \"\"\nwhile number > 0:\n    binary = str(number % 2) + binary\n    number //= 2\nprint(binary)",
+      "options": ["11100", "10110", "11001", "10011"],
+      "answer": "10011"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "nums = [3, 5, 7]\nres = 0\ni = 0\nwhile i < len(nums):\n    res += nums[i]\n    i += 1\nprint(res)",
+      "options": ["10", "15", "14", "12"],
+      "answer": "15"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "nums = [4, 7, 9, 2, 7, 5]\ntarget = 7\ni = 0\nwhile i < len(nums):\n    if nums[i] == target:\n        print(i)\n        break\n    i += 1\nelse:\n    print(\"-1\")",
+      "options": ["0", "1", "-1", "4"],
+      "answer": "1"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "a = 12345\nb = 54321\na_str = str(a)\nb_str = str(b)\nwhile len(a_str) > 0:\n    if a_str[0] not in b_str:\n        print(\"-1\")\n        break\n    b_str = b_str.replace(a_str[0], \"\", 1)\n    a_str = a_str[1:]\nelse:\n    print(\"1\")",
+      "options": ["0", "-1", "1", "2"],
+      "answer": "1"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "ticket = 385916\ns = str(ticket)\nleft_sum = 0\nright_sum = 0\ni = 0\nwhile i < 3:\n    left_sum += int(s[i])\n    right_sum += int(s[i+3])\n    i += 1\nif left_sum == right_sum:\n    print(\"ticket\")\nelse:\n    print(\"-1\")",
+      "options": ["ticket", "2", "-1", "Дұрыс жауабы жоқ"],
+      "answer": "ticket"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "a = 56\nb = 98\nwhile b != 0:\n    a, b = b, a % b\nprint(a)",
+      "options": ["14", "98", "56", "7"],
+      "answer": "14"
+    },
+    {
+      "question": "While циклінің дұрыс сипаттамасын таңдаңыз.",
+      "options": ["Параметрлі, орындалу саны белгілі цикл", "Шартты, орындалу саны белгісіз цикл", "Тармақталу операторы", "Функцияны анықтау"],
+      "answer": "Шартты, орындалу саны белгісіз цикл"
+    },
+    {
+      "question": "Шексіз циклді (`while True`) тоқтату үшін қандай пернелер комбинациясы қолданылады?",
+      "options": ["Ctrl + V", "Ctrl + S", "Alt + F4", "Ctrl + C"],
+      "answer": "Ctrl + C"
+    }
+  ],
+  "Функция (Python)": [
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def sum_list(numbers):\n    total = 0\n    for num in numbers:\n        total += num\n    return total\nprint(sum_list([1,2,3,4,5]))",
+      "options": ["14", "120", "15", "60"],
+      "answer": "15"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def find_max(numbers):\n    max_num = numbers[0]\n    for num in numbers:\n        if num > max_num:\n            max_num = num\n    return max_num\nprint(find_max([0,101,3,-1]))",
+      "options": ["101", "0", "3", "-1"],
+      "answer": "101"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def count_vowels(string):\n    vowels = \"aeiouAEIOU\"\n    count = 0\n    for char in string:\n        if char in vowels:\n            count += 1\n    return count\nprint(count_vowels(\"abracadabra\"))",
+      "options": ["7", "3", "5", "6"],
+      "answer": "5"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def fibonacci(n):\n    sequence = [0, 1]\n    for _ in range(2, n):\n        sequence.append(sequence[-1] + sequence[-2])\n    return sequence[:n]\nprint(fibonacci(3))",
+      "options": ["[1, 1, 0]", "[0, 1, 2]", "[0, 1, 0]", "[0, 1, 1]"],
+      "answer": "[0, 1, 1]"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def count_greater(numbers, threshold):\n    count = 0\n    for num in numbers:\n        if num > threshold:\n            count += 1\n    return count\nprint(count_greater([1,2,3,4,5], 3))",
+      "options": ["1", "2", "3", "4"],
+      "answer": "2"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def are_brackets_balanced(string):\n    balance = 0\n    for char in string:\n        if char == \"(\":\n            balance += 1\n        elif char == \")\":\n            balance -= 1\n        if balance < 0:\n            return False\n    return balance == 0\nprint(are_brackets_balanced(\"(.)(.((.)))\"))",
+      "options": ["3", "5", "4", "False"],
+      "answer": "False"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def fizz_buzz(n):\n    result = []\n    for i in range(1, n + 1):\n        if i % 3 == 0 and i % 5 == 0:\n            result.append(\"FizzBuzz\")\n        elif i % 3 == 0:\n            result.append(\"Fizz\")\n        elif i % 5 == 0:\n            result.append(\"Buzz\")\n        else:\n            result.append(i)\n    return result\nprint(fizz_buzz(13))",
+      "options": ["[1, 2, 'Fizz', 4, 'Buzz', 'Fizz', 7, 8, 'Fizz', 'Buzz', 11, 'Fizz', 13]", "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]", "[1, 'Fizz', 'Buzz', 'FizzBuzz', 13]", "[1, 2, 'Fizz', 4, 'Buzz', 'Fizz', 7, 8, 'Fizz', 'Buzz', 11, 12, 13]"],
+      "answer": "[1, 2, 'Fizz', 4, 'Buzz', 'Fizz', 7, 8, 'Fizz', 'Buzz', 11, 'Fizz', 13]"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def contains_substring(string, substring):\n    for i in range(len(string) - len(substring) + 1):\n        if string[i:i + len(substring)] == substring:\n            return True\n    return False\nprint(contains_substring(\"qwerty\", 'wer'))",
+      "options": ["False", "True", "None", "Дұрыс жауабы жоқ"],
+      "answer": "True"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def longest_sequence(lst):\n    if not lst:\n        return 0\n    max_length = current_length = 1\n    for i in range(1, len(lst)):\n        if lst[i] == lst[i - 1]:\n            current_length += 1\n        else:\n            current_length = 1\n        max_length = max(max_length, current_length)\n    return max_length\nprint(longest_sequence(['abc', 'ab', 'abcad', 'abw', 'abxx']))",
+      "options": ["6", "5", "3", "1"],
+      "answer": "1"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def rle_encode(string):\n    if not string:\n        return \"\"\n    encoded = \"\"\n    count = 1\n    for i in range(1, len(string)):\n        if string[i] == string[i - 1]:\n            count += 1\n        else:\n            encoded += string[i - 1] + str(count)\n            count = 1\n    encoded += string[-1] + str(count)\n    return encoded\nprint(rle_encode(\"qqqwwwdfdae\"))",
+      "options": ["qqqwwwdfdae", "q3w3d1f1d1a1e1", "q3w3dfdae", "Error q3w3d1f1d1a2"],
+      "answer": "q3w3d1f1d1a1e1"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def lucas_numbers(n):\n    if n == 0:\n        return []\n    if n == 1:\n        return [2]\n    lucas = [2, 1]\n    for _ in range(2, n):\n        lucas.append(lucas[-1] + lucas[-2])\n    return lucas\nprint(lucas_numbers(3))",
+      "options": ["[2, 1, 3]", "[1, 2, 3]", "[3, 1, 2]", "[2, 1, 1]"],
+      "answer": "[2, 1, 3]"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def int_to_roman(num):\n    val = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1]\n    syms = [\"M\",\"CM\",\"D\",\"CD\",\"C\",\"XC\",\"L\",\"XL\",\"X\",\"IX\",\"V\",\"IV\",\"I\"]\n    roman = \"\"\n    for i in range(len(val)):\n        while num >= val[i]:\n            roman += syms[i]\n            num -= val[i]\n    return roman\nprint(int_to_roman(12))",
+      "options": ["XII", "XI", "CXII", "IVII"],
+      "answer": "XII"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def reverse_string(string):\n    return string[::-1]\nprint(reverse_string('qqqwwee'))",
+      "options": ["qqqwwee", "weeqqq", "eewwqqq", "eqqwqqe"],
+      "answer": "eewwqqq"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def celsius_to_fahrenheit(celsius):\n    return celsius * 9/5 + 32\nprint(celsius_to_fahrenheit(30))",
+      "options": ["85.0", "30.0", "100.0", "86.0"],
+      "answer": "86.0"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def can_be_palindrome(string):\n    def is_palindrome(s):\n        return s == s[::-1]\n    for i in range(len(string)):\n        if is_palindrome(string[:i] + string[i+1:]):\n            return True\n    return False\nprint(can_be_palindrome('qazaqi'))",
+      "options": ["True", "False", "None", "Қате"],
+      "answer": "True"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def sum_even(numbers):\n    total = 0\n    for num in numbers:\n        if num % 2 == 0:\n            total += num\n    return total\nprint(sum_even([1,1,2,3,3,4,4,5]))",
+      "options": ["6", "8", "10", "12"],
+      "answer": "10"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def product_of_list(numbers):\n    result = 1\n    for num in numbers:\n        result *= num\n    return result\nprint(product_of_list([1,2,3,4]))",
+      "options": ["12", "24", "36", "48"],
+      "answer": "24"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "import math\ndef quadratic_roots(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant > 0:\n        root1 = (-b + math.sqrt(discriminant)) / (2*a)\n        root2 = (-b - math.sqrt(discriminant)) / (2*a)\n        return root1, root2\n    elif discriminant == 0:\n        root = -b / (2*a)\n        return root\n    else:\n        return \"joq\"\nprint(quadratic_roots(1,4,0))",
+      "options": ["(0.0, -4.0)", "(4.0, 0.0)", "(-4.0, 0.0)", "joq"],
+      "answer": "(0.0, -4.0)"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def to_snake_case(string):\n    result = \"\"\n    for char in string:\n        if char.isupper():\n            result += \"_\" + char.lower()\n        else:\n            result += char\n    return result.lstrip(\"_\")\nprint(to_snake_case(\"CamelCaseQoi\"))",
+      "options": ["Camel_Case_Qoi", "camel_caseqoi", "camel_case_qoi", "camelcaseqoi"],
+      "answer": "camel_case_qoi"
+    },
+    {
+      "question": "Төмендегі кодтың нәтижесі қандай болады?",
+      "code": "def sieve_of_eratosthenes(n):\n    primes = [True] * (n + 1)\n    primes[0] = primes[1] = False\n    for i in range(2, int(n**0.5) + 1):\n        if primes[i]:\n            for j in range(i*i, n + 1, i):\n                primes[j] = False\n    return [i for i in range(n + 1) if primes[i]]\nprint(sieve_of_eratosthenes(25))",
+      "options": ["[2, 3, 5, 7, 11, 13, 17, 23]", "[2, 3, 5, 7, 11, 13, 19, 23]", "[2, 3, 5, 7, 13, 17, 19, 23]", "[2, 3, 5, 7, 11, 13, 17, 19, 23]"],
+      "answer": "[2, 3, 5, 7, 11, 13, 17, 19, 23]"
+    }
+  ],
+  "Файлмен жұмыс (Python)": [
+    {
+      "question": "`strip()` әдісінің мақсаты не?",
+      "options": ["Мәтіндерді массивке түрлендіру", "Мәтіннің алдындағы және артындағы бос орындарды жою", "Мәтіннің бірінші жолын оқу", "Тінтуір меңзерінің позициясын көрсету"],
+      "answer": "Мәтіннің алдындағы және артындағы бос орындарды жою"
+    },
+    {
+      "question": "`seek()` әдісінің мақсаты не?",
+      "options": ["Меңзер позициясын өзгерту", "Мәтінге дерек жазу", "Мәтіннің бірінші жолын оқу", "Тінтуір меңзерінің позициясын көрсету"],
+      "answer": "Меңзер позициясын өзгерту"
+    },
+    {
+      "question": "`tell()` әдісінің мақсаты не?",
+      "options": ["Меңзер позициясын өзгерту", "Мәтінге дерек жазу", "Мәтіннің бірінші жолын оқу", "Тінтуір меңзерінің позициясын көрсету"],
+      "answer": "Тінтуір меңзерінің позициясын көрсету"
+    },
+    {
+      "question": "Python тілінде жұмыс істеуге болатын негізгі файл типі қандай?",
+      "options": ["Графикалық файл", "Бейне файлы", "Дыбыстық файл", "Мәтіндік файл"],
+      "answer": "Мәтіндік файл"
+    },
+    {
+      "question": "Файлды бинарлы режимде ашу үшін қандай символ қолданылады?",
+      "options": ["t", "r+", "w", "b"],
+      "answer": "b"
+    },
+    {
+      "question": "`Output.txt` файлындағы нәтижені анықтаңыз. Ескерту: `print` функциясы консольге шығарады.",
+      "code": "# input.txt мазмұны:\n# Computer\nfile = open(\"input.txt\", \"r\")\na = file.read()\nprint(a)",
+      "options": ["Computer", "Ештеңе", "Қате", "Дұрыс жауабы жоқ"],
+      "answer": "Ештеңе"
+    },
+    {
+      "question": "Консольге шығатын нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны:\n# Computer\nfile = open(\"input.txt\", \"r\")\na = file.read(5)\nprint(a)",
+      "options": ["Computer", "Compu", "Comp", "Ештеңе"],
+      "answer": "Compu"
+    },
+    {
+      "question": "`open` функциясындағы `encoding=\"utf-8\"` аргументінің мақсаты не?",
+      "options": ["Латын әріптерінің дұрыс оқылуын қамтамасыз ету", "Орыс, қазақ әріптерінің дұрыс оқылуын қамтамасыз ету", "Берілген мысалда аргументтің мақсаты жоқ", "Python кодының нұсқасын көрсету"],
+      "answer": "Орыс, қазақ әріптерінің дұрыс оқылуын қамтамасыз ету"
+    },
+    {
+      "question": "`r` режимінде ашылған файлға жазуға болмайды. `input.txt` файлының соңғы мазмұны қандай болады?",
+      "code": "# input.txt бастапқы мазмұны:\n# Computer\nfile = open(\"input.txt\", \"r\")\na = file.read(5)\n# file.write(a) -> бұл қатар қате тудырады\nfile.close()",
+      "options": ["Computer", "Compu", "ComputerCompu", "Қате (UnsupportedOperation)"],
+      "answer": "Computer"
+    },
+    {
+      "question": "`input.txt` файлындағы нәтижені анықтаңыз.",
+      "code": "# input.txt бастапқы мазмұны:\n# Computer\nfile = open(\"input.txt\", \"r+\")\na = file.read(5)\nfile.write(a)\nfile.close()",
+      "options": ["ComputerCompu", "Computer Compu", "Compu", "ComputerComputer"],
+      "answer": "ComputerCompu"
+    },
+    {
+      "question": "`output.txt` файлындағы нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны: Computer\nfile = open(\"input.txt\", \"r\")\nfile.read(2)\na = file.read(3)\nfile2 = open(\"output.txt\",\"w\")\nfile2.write(a)\nfile.close()\nfile2.close()",
+      "options": ["Co", "mpu", "ter", "Compu"],
+      "answer": "mpu"
+    },
+    {
+      "question": "`output.txt` файлындағы нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны: Computer\nfile = open(\"input.txt\", \"r\")\nfile.seek(3)\na = file.read()\nfile2 = open(\"output.txt\", \"w\")\nfile2.write(a)\nfile.close()\nfile2.close()",
+      "options": ["Computer", "Compu", "puter", "World"],
+      "answer": "puter"
+    },
+    {
+      "question": "`output.txt` файлындағы нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны:\n# Computer\n# World\nfile = open(\"input.txt\", \"r\")\nfile.seek(3)\na = file.readline()\nfile2 = open(\"output.txt\",\"w\")\nfile2.write(a)\nfile.close()\nfile2.close()",
+      "options": ["Computer", "puter\\n", "World", "puterWorld"],
+      "answer": "puter\\n"
+    },
+    {
+      "question": "`output.txt` файлындағы нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны:\n# Super\n# Computer\n# World\nfile = open(\"input.txt\", \"r\")\na = file.readline()\nb = file.readline()\nfile2 = open(\"output.txt\", \"w\")\nfile2.write(b + a)\nfile.close()\nfile2.close()",
+      "options": ["Super\\nComputer\\n", "Computer\\nSuper\\n", "SuperComputer", "ComputerSuper"],
+      "answer": "Computer\\nSuper\\n"
+    },
+    {
+      "question": "Консольдағы нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны:\n# Super\n# Computer\n# World\nfile = open(\"input.txt\", \"r\")\na = file.readlines()\nprint(a)",
+      "options": ["SuperComputerWorld", "Super Computer World", "['Super', 'Computer', 'World']", "['Super\\n', 'Computer\\n', 'World']"],
+      "answer": "['Super\\n', 'Computer\\n', 'World']"
+    },
+    {
+      "question": "`read()` функциясының негізгі мақсаты не?",
+      "options": ["Файлдағы бүкіл ақпаратты оқу", "Файлдағы бірінші жолды оқу", "Файлдағы жолдардан массив құрастыру", "Файлды жабу"],
+      "answer": "Файлдағы бүкіл ақпаратты оқу"
+    },
+    {
+      "question": "Код орындалғанда қандай нәтиже болады?",
+      "code": "# input.txt мазмұны: Computers\nfile = open(\"input.txt\", \"r\")\na = file.read()\na = int(a) # ValueError\nfile.close()",
+      "options": ["Computers", "Ештеңе", "Қате (ValueError)", "Дұрыс жауабы жоқ"],
+      "answer": "Қате (ValueError)"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны: Computers\nfile = open(\"input.txt\", \"r\")\nfile.seek(2)\nfile.read(3)\na = file.tell()\nprint(a)",
+      "options": ["2", "3", "5", "7"],
+      "answer": "5"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "# input.txt мазмұны:\n# Comp\n# is\n# my\n# Love\nfile = open(\"input.txt\", \"r\")\na = file.readlines()\nprint(a[3])",
+      "options": ["Comp", "Love", "Қате", "my"],
+      "answer": "Love"
+    },
+    {
+      "question": "`output.txt` файлындағы нәтижені анықтаңыз.",
+      "code": "file = open(\"output.txt\", \"w\")\nfile.write(\"********\")\nfile.write(\"* *\")\nfile.write(\"********\")",
+      "options": ["Кескін программадағы түрде жазылады", "Кескін толығымен бір жолға жазылады", "Ештене жазылмайды", "Программа қатені қайтарады"],
+      "answer": "Кескін толығымен бір жолға жазылады"
+    }
+  ],
+  "Екі өлшемді массив (Python)": [
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[2, 4, 1],\n     [4, 2, 5],\n     [7, 6, 3]]\nprint(a[2][1], a[0][-1])",
+      "options": ["2 4", "4 3", "6 1", "3 6"],
+      "answer": "6 1"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[2, 4, 1],\n     [4, 2, 5],\n     [7, 6, 3]]\nprint(a[0], a[-3])",
+      "options": ["[2, 4, 1] [2, 4, 1]", "[2, 4, 1] [7, 6, 3]", "[4, 2, 5] [2, 4, 1]", "Қате"],
+      "answer": "[2, 4, 1] [2, 4, 1]"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[5, 2, 1],\n     [6, 3, 7],\n     [9, 5, 8]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i == 1:\n            print(a[i][j], end=\"\")",
+      "options": ["235", "637", "569", "Қате"],
+      "answer": "637"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[5, 2, 1],\n     [6, 3, 7],\n     [9, 5, 8]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i == 1 and j == 1:\n            print(a[i][j], end=\"\")",
+      "options": ["1", "3", "9", "5"],
+      "answer": "3"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[23, 53, 13],\n     [34, 51, 73],\n     [56, 61, 13]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i % 2 == 0 and j % 2 == 0:\n            print(a[i][j], end=\" \")",
+      "options": ["34 53 13 73", "61 56 13 73", "23 13 56 13 ", "73 13 51 34"],
+      "answer": "23 13 56 13 "
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[23, 53, 13],\n     [34, 51, 73],\n     [56, 61, 13]]\nfor i in range(0, 2):\n    for j in range(0, 2):\n        if a[i][j] % 3 == 0:\n            print(a[i][j], end=\"\")",
+      "options": ["23", "51", "53", "13"],
+      "answer": "51"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[4, 13, 14, 4, 1],\n     [76, 62, 64, 23, 8]]\nfor i in range(0, 3):\n    for j in range(0, 2):\n        print(a[i][j], end=\" \")",
+      "options": ["4 13 76 62", "4 13 14 76 62 64", "4 76 13 62", "Қате (IndexError)"],
+      "answer": "Қате (IndexError)"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[15, 62, 63],\n     [64, 83, 92],\n     [11, 73, 84]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i == j:\n            print(a[i][j], end=\" \")",
+      "options": ["83 62 73", "15 83 84 ", "84 11 92", "64 83 92"],
+      "answer": "15 83 84 "
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[2, 4, 1],\n     [4, 2, 5],\n     [7, 6, 3]]\nfor i in range(0, 3):\n    for j in range(0, 2):\n        if a[i][j] > a[i][j+1]:\n            a[i][j], a[i][j+1] = a[i][j+1], a[i][j]\nprint(a)",
+      "options": ["[[2, 1, 4], [2, 4, 5], [6, 3, 7]]", "[[1, 2, 4], [2, 4, 5], [3, 6, 7]]", "[[2, 4, 1], [2, 4, 5], [6, 7, 3]]", "Қате"],
+      "answer": "[[2, 1, 4], [2, 4, 5], [6, 3, 7]]"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[6], [5], [4, 2], [3, 1]]\nprint(a[3][-1], a[-3][1])",
+      "options": ["6", "5", "2", "Қате (IndexError)"],
+      "answer": "Қате (IndexError)"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[7, 2], [4, 6]]\nfor i in range(0, 2):\n    a[i][i] = a[i][i] * a[i][i]\nprint(a)",
+      "options": ["[[14, 4], [8, 12]]", "[[49, 2], [4, 36]]", "[[49, 4], [16, 36]]", "Қате"],
+      "answer": "[[49, 2], [4, 36]]"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз (Бас диагоналдан төмен орналасқан элементтер).",
+      "code": "a = [[6, 4, 5],\n     [2, 8, 9],\n     [3, 6, 2]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i > j:\n            print(a[i][j], end=\" \")",
+      "options": ["4 5 9 ", "2 3 6 ", "6 8 2 ", "3 8 5 "],
+      "answer": "2 3 6 "
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз (Бас диагоналдан жоғары орналасқан элементтер).",
+      "code": "a = [[6, 4, 5],\n     [2, 8, 9],\n     [3, 6, 2]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i < j:\n            print(a[i][j], end=\" \")",
+      "options": ["4 5 9 ", "2 3 6 ", "6 8 2 ", "3 8 5 "],
+      "answer": "4 5 9 "
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз (Бас диагонал элементтері).",
+      "code": "a = [[6, 4, 5],\n     [2, 8, 9],\n     [3, 6, 2]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i == j:\n            print(a[i][j], end=\" \")",
+      "options": ["4 5 9 ", "2 3 6 ", "6 8 2 ", "3 8 5 "],
+      "answer": "6 8 2 "
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз (Қосымша диагонал элементтері).",
+      "code": "a = [[6, 4, 5],\n     [2, 8, 9],\n     [3, 6, 2]]\nfor i in range(0, 3):\n    for j in range(0, 3):\n        if i + j == 2:\n            print(a[i][j], end=\" \")",
+      "options": ["4 5 9 ", "2 3 6 ", "6 8 2 ", "5 8 3 "],
+      "answer": "5 8 3 "
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз (Бас диагонал элементтерінің қосындысы).",
+      "code": "a = [[6, 4, 5],\n     [2, 8, 9],\n     [3, 6, 2]]\ncnt = 0\nfor i in range(0, 3):\n    cnt = cnt + a[i][i]\nprint(cnt)",
+      "options": ["65", "16", "15", "20"],
+      "answer": "16"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[35, 47, 76],\n     [93, 65, 13],\n     [87, 56, 91]]\ncnt = 0\nfor i in range(1, 3):\n    for j in range(1, 3):\n        cnt = cnt + a[i][j]\nprint(cnt)",
+      "options": ["225", "148", "664", "224"],
+      "answer": "225"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[35, 47, 76],\n     [93, 65, 13],\n     [87, 56, 91]]\ncnt = 0\nfor i in range(1, 3):\n    cnt = cnt + a[i][i]\nprint(cnt)",
+      "options": ["146", "104", "156", "91"],
+      "answer": "156"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[35, 47, 76],\n     [93, 65, 13],\n     [87, 56, 91]]\nfor i in range(1, 3):\n    cnt = 0\n    for j in range(1, 3):\n        cnt = cnt + a[i][j]\n    if cnt > 100:\n        print(a[i])",
+      "options": ["[35, 47, 76]", "[93, 65, 13]", "[87, 56, 91]", "Қате"],
+      "answer": "[87, 56, 91]"
+    },
+    {
+      "question": "Консольдегі нәтижені анықтаңыз.",
+      "code": "a = [[35, 47, 76],\n     [93, 65, 13],\n     [87, 56, 91]]\nfor j in range(1, 3):\n    cnt = 0\n    for i in range(1, 3):\n        cnt = cnt + a[i][j]\n    if cnt < 100:\n        print(a[j])",
+      "options": ["[35, 47, 76]", "[93, 65, 13]", "Ештене шықпайды", "Қате"],
+      "answer": "Ештене шықпайды"
+    }
+  ],
+  "SQL (Деректер қоры)": [
+    {
+      "question": "Негізгі кестенің бір жазбасына, бағынышты кестенің көп жазбасы сәйкес келетін деректер қорының байланысы қалай аталады?",
+      "options": ["Біреуден-біреуге", "Біреуден-көпке", "Көптен-көпке", "Біреуден-бірнешеге"],
+      "answer": "Біреуден-көпке"
+    },
+    {
+      "question": "Ақпаратты екіөлшемді кестелер түрінде ұсынатын деректер қоры қалай аталады?",
+      "options": ["Иерархиялық", "Желілік", "Графтық", "Реляциялық"],
+      "answer": "Реляциялық"
+    },
+    {
+      "question": "SQL тілінде сандық бағанның орташа мәнін есептеу үшін қандай функция қолданылады?",
+      "options": ["MAX", "MIN", "COUNT", "AVG"],
+      "answer": "AVG"
+    },
+    {
+      "question": "`Users` кестесіне берілген жазбаны енгізу сұранысын жазыңыз (ID өрісін енгізу қажет емес).",
+      "options": [
+        "INSERT TO users (Name, Age, Gender) VALUES (Даурен, 19, М);",
+        "INSERT INTO users (Name, Age, Gender) VALUES (\"Даурен\", 19, \"M\");",
+        "INSERT INTO users (Name, Age, Gender) VALUES (Даурен, \"19\", М);",
+        "INSERT TO users (Name, Age, Gender) VALUES (\"Даурен\", 22, \"M\");"
+      ],
+      "answer": "INSERT INTO users (Name, Age, Gender) VALUES (\"Даурен\", 19, \"M\");"
+    },
+    {
+      "question": "`orders` кестесінен бағасы (price) 100000-нан асатын барлық жазбаларды шығаратын сұранысты таңдаңыз.",
+      "options": [
+        "SELECT price FROM orders WHERE price > 100000",
+        "SELECT * FROM price WHERE orders > 100000",
+        "SELECT * FROM orders WHERE price > 100000",
+        "SELECT orders FROM price WHERE price > 100000"
+      ],
+      "answer": "SELECT * FROM orders WHERE price > 100000"
+    },
+    {
+      "question": "`orders` кестесінде атының құрамында \"К\" әрпі бар тауарлардың жазбаларын экранға шығаратын сұранысты табыңыз.",
+      "options": [
+        "SELECT * FROM orders WHERE name LIKE \"К%\"",
+        "SELECT * FROM orders WHERE name LIKE \"%К%\"",
+        "SELECT * FROM orders WHERE name LIKE \"_K_\"",
+        "SELECT * FROM orders WHERE name LIKE \"% \""
+      ],
+      "answer": "SELECT * FROM orders WHERE name LIKE \"%К%\""
+    },
+    {
+      "question": "`Clients` кестесінен аты 'Nurgissa' болатын жазбаларды жою сұранысы.",
+      "options": [
+        "DROP FROM clients WHERE name = \"Nurgissa\"",
+        "DELETE FROM clients WHERE name = Nurgissa",
+        "DELETE FROM clients WHERE name = \"Nurgissa\"",
+        "DROP FROM clients WHERE name = Nurgissa"
+      ],
+      "answer": "DELETE FROM clients WHERE name = \"Nurgissa\""
+    },
+    {
+      "question": "Бір сұраныстың ішінде басқа сұранысты жазуға мүмкіндік беретін оператор.",
+      "options": ["BETWEEN", "AS", "DISTINCT", "IN"],
+      "answer": "IN"
+    },
+    {
+      "question": "`books` атындағы жаңа деректер базасын құру сұранысын анықтаңыз.",
+      "options": ["CREATE DATABASE books", "NEW DATABASE books", "ADD DATABASE books", "MAKE DATABASE books"],
+      "answer": "CREATE DATABASE books"
+    },
+    {
+      "question": "`Teachers` кестесіне жаңа `qualification` өрісін қосу сұранысы.",
+      "options": [
+        "ADD COLUMN qualification VARCHAR(20) TO teachers",
+        "ALTER TABLE teachers ADD qualification VARCHAR(20)",
+        "ADD qualification VARCHAR(20) TO teachers",
+        "ALTER TABLE teachers ADD COLUMN qualification VARCHAR(20)"
+      ],
+      "answer": "ALTER TABLE teachers ADD COLUMN qualification VARCHAR(20)"
+    },
+    {
+      "question": "Сандық деректер типіне жататын нұсқаны таңдаңыз.",
+      "options": ["DATE", "VARCHAR", "BIGINT", "LONGTEXT"],
+      "answer": "BIGINT"
+    },
+    {
+      "question": "Бірегейлікті (қайталанбауды) талап ететін өріс параметрі.",
+      "options": ["PRIMARY KEY", "NOT NULL", "AUTO_INCREMENT", "UNIQUE"],
+      "answer": "UNIQUE"
+    },
+    {
+      "question": "Бастапқы кілт (PRIMARY KEY) ретінде пайдаланыла алатын өрісті анықтаңыз.",
+      "options": ["Аты", "Мекен-жай", "Төлқұжат нөмірі", "Атасының аты-жөні"],
+      "answer": "Төлқұжат нөмірі"
+    },
+    {
+      "question": "Реляциялық деректер қорында кестелерді біріктіру кезінде сол жақтағы кестенің барлық жазбаларын қарастыратын оператор.",
+      "options": ["INNER JOIN", "RIGHT JOIN", "LEFT JOIN", "EXCLUSIVE JOIN"],
+      "answer": "LEFT JOIN"
+    },
+    {
+      "question": "Кестедегі ұяшықтағы бос деректердің белгіленуі.",
+      "options": ["NONE", "NULL", "FALSE", "NOT"],
+      "answer": "NULL"
+    },
+    {
+      "question": "`Person` кестесінде, жынысы (gender) \"F\" болатын жазбалардың жынысын \"М\" мәніне ауыстыратын сұранысты анықтаңыз.",
+      "options": [
+        "UPDATE person SET gender = 'F' WHERE gender = 'M'",
+        "UPDATE person SET gender = 'M' WHERE gender = 'F'",
+        "UPDATE TABLE person SET gender = 'F' WHERE gender = 'M'",
+        "UPDATE TABLE person SET gender = 'M' WHERE gender = 'F'"
+      ],
+      "answer": "UPDATE person SET gender = 'M' WHERE gender = 'F'"
+    },
+    {
+      "question": "Төмендегі сұраныстың мақсатын түсіндіріңіз.",
+      "code": "SELECT * FROM laptops WHERE name LIKE '%A'",
+      "options": [
+        "`laptops` кестесінен аттары 'А' әрпінен басталатын жазбаларды шығарады",
+        "`laptops` кестесінен аттарының ішінде 'А' әрпі бар жазбаларды шығарады",
+        "`laptops` кестесінен аттары 'А' әрпімен аяқталатын жазбаларды шығарады",
+        "`laptops` кестесінен аттары 'А' әрпінен басталатын және екі әріптен тұратын жазбаларды шығарады"
+      ],
+      "answer": "`laptops` кестесінен аттары 'А' әрпімен аяқталатын жазбаларды шығарады"
+    },
+    {
+      "question": "Екі өрістің деректерін бір бағанға біріктіріп шығаруға қажетті оператор.",
+      "options": ["COUNT", "CONCAT", "MAX", "AVG"],
+      "answer": "CONCAT"
+    },
+    {
+      "question": "Төмендегі сұраныстың нәтижесін анықтаңыз.",
+      "code": "SELECT id FROM houses WHERE year > 2024",
+      "options": [
+        "2024 жылдан кейін салынған үйлердің барлық өрістерін шығарады",
+        "2024 жылы салынған үйлердің `id` өрістерін шығарады",
+        "2024 жылдан кейін салынған үйлердің `id` өрісін шығарады",
+        "2024 жылы салынған үйлердің барлық өрістерін шығарады"
+      ],
+      "answer": "2024 жылдан кейін салынған үйлердің `id` өрісін шығарады"
+    },
+    {
+      "question": "Дұрыс жазылған сұранысты анықтаңыз.",
+      "options": [
+        "SELECT * FROM users WHERE date=min();",
+        "SELECT SUM() FROM users GROUP BY name DESC;",
+        "SELECT MAX(age) OR MAX(gender) FROM users",
+        "SELECT AVG(age) FROM users;"
+      ],
+      "answer": "SELECT AVG(age) FROM users;"
+    }
+  ],
+  "HTML": [
+    {
+      "question": "Кестенің ұяшықтарының арасындағы қашықтыққа жауапты атрибутты таңдаңыз.",
+      "options": ["bordercolor", "border", "cellspacing", "cellpadding"],
+      "answer": "cellspacing"
+    },
+    {
+      "question": "Іші бос дөңгелектермен маркерленген тізімді жасау үшін қандай тег қолданылады?",
+      "options": ["<ol type=\"disk\">", "<ul type=\"circle\">", "<ul type=\"disk\">", "<ul type=\"square\">"],
+      "answer": "<ul type=\"circle\">"
+    },
+    {
+      "question": "Қалқымалы тізім (выпадающий список) элементін қосуға қажетті тегті таңдаңыз.",
+      "options": ["<option></option>", "<legend></legend>", "<textarea></textarea>", "<select></select>"],
+      "answer": "<option></option>"
+    },
+    {
+      "question": "<font> тегіндегі мәтіннің шрифтін (стилін) өзгертуге жауапты атрибут.",
+      "options": ["color", "size", "face", "style"],
+      "answer": "face"
+    },
+    {
+      "question": "<video> тегі арқылы қосылатын видеоның бірнеше рет қайталануына жауапты атрибут.",
+      "options": ["autoplay", "controls", "loop", "src"],
+      "answer": "loop"
+    },
+    {
+      "question": "<!DOCTYPE HTML> тегінің мақсаты не?",
+      "options": ["Веб-парақшаның қауіпсіздік протоколдарын күшейту", "Веб-парақшаның барлық құрылғыларда дұрыс көрсетілуін қамтамасыз ету", "Веб-парақшаның HTML5 нұсқасын пайдаланатынын көрсету", "Веб-парақшаны терезелік режимде ашу"],
+      "answer": "Веб-парақшаның HTML5 нұсқасын пайдаланатынын көрсету"
+    },
+    {
+      "question": "Веб-парақшаның негізгі ақпараттық бөлігі (контенті) орналасатын тег.",
+      "options": ["<head>", "<title>", "<html>", "<body>"],
+      "answer": "<body>"
+    },
+    {
+      "question": "Тінтуір меңзері суретке жақындаған кезде, экран бетіне шығатын мәтінді қосуға қажетті атрибут.",
+      "options": ["img", "src", "title", "alt"],
+      "answer": "title"
+    },
+    {
+      "question": "Қалқымалы тізімнің бір нұсқасын алдын-ала таңдап шығаруға қажетті атрибут.",
+      "options": ["value", "placeholder", "checked", "selected"],
+      "answer": "selected"
+    },
+    {
+      "question": "Сілтеменің қалай ашылатындығын (мысалы, жаңа бетте) анықтауға қажетті атрибут.",
+      "options": ["a", "title", "target", "href"],
+      "answer": "target"
+    },
+    {
+      "question": "Форманың деректерін жіберуге қолданылатын стандартты әдіс түрі.",
+      "options": ["POST", "GET", "MODIFY", "TRANSACTION"],
+      "answer": "POST"
+    },
+    {
+      "question": "3 бағаннан және 3 қатардан тұратын кестеде барлығы неше <td> тегі қолданылған?",
+      "options": ["3", "6", "9", "12"],
+      "answer": "9"
+    },
+    {
+      "question": "Формадағы \"Сбросить\" батырмасына сәйкес келетін `input` элементінің типі.",
+      "options": ["reset", "submit", "checkbox", "radio"],
+      "answer": "reset"
+    },
+    {
+      "question": "Мәтіннің астын сызуға жауапты тег.",
+      "options": ["<strong>", "<strike>", "<em>", "<ins>"],
+      "answer": "<ins>"
+    },
+    {
+      "question": "Форма элементтерінің жиынтығын топтастыруға арналған тег.",
+      "options": ["<fieldset>", "<label>", "<input type=\"submit\">", "<input type=\"checkbox\">"],
+      "answer": "<fieldset>"
+    },
+    {
+      "question": "Backend дегеніміз не?",
+      "options": ["Сайттың клиентке көрінетін бөлігі", "Сайттың серверлік, логикалық бөлігі", "Сайттың деректер қоры", "Сайттың дизайны"],
+      "answer": "Сайттың серверлік, логикалық бөлігі"
+    },
+    {
+      "question": "Дара (жұпсыз) тегті анықтаңыз.",
+      "options": ["<center>", "<font>", "<q>", "<img>"],
+      "answer": "<img>"
+    },
+    {
+      "question": "Жұпты тегті анықтаңыз.",
+      "options": ["<br>", "<pre>", "<hr>", "<input>"],
+      "answer": "<pre>"
+    },
+    {
+      "question": "Сырғымалы жол (`<marquee>`) атрибуттарына жатпайтын нұсқаны анықтаңыз.",
+      "options": ["direction", "scrollamount", "scrollspeed", "scrolldelay"],
+      "answer": "scrollspeed"
+    },
+    {
+      "question": "Берілген парақшада қандай тег қолданылмаған?",
+      "options": ["sub", "marquee", "ul", "q"],
+      "answer": "marquee"
+    }
+  ],
+  "CSS": [
+    {
+      "question": "Мәтіндегі әрбір сөздің бірінші әріптерін бас әріппен жазуға қажетті қасиет.",
+      "options": ["text-transform: capitalize", "text-style: uppercase", "font-style: capitalize", "font-transform: uppercase"],
+      "answer": "text-transform: capitalize"
+    },
+    {
+      "question": "Экран бетіндегі элементті толығымен мөлдір (көрінбейтін) етуге жауапты қасиет.",
+      "options": ["opacity: 0.5", "opacity: 1", "opacity: 0", "opacity: 0,5"],
+      "answer": "opacity: 0"
+    },
+    {
+      "question": "Көрсетілген мәтінге қандай қасиет қолданылмады?",
+      "code": "/* Мәтінге берілген стильдер: color: white; text-transform: uppercase; text-align: center; */",
+      "options": ["color: white;", "text-decoration: overline;", "text-transform: uppercase;", "text-align: center;"],
+      "answer": "text-decoration: overline;"
+    },
+    {
+      "question": "Кіріктірілген стильдің (встроенный) сипаттамасы қандай?",
+      "options": ["Құжатпен <link> элементінің көмегімен байланысады", "style атрибутын қолдану арқылы анықталады", "HTML құжаттың ішінде <style> тегімен жазылады", "Егер белгілі бір стиль анықталмаса қолданылады"],
+      "answer": "style атрибутын қолдану арқылы анықталады"
+    },
+    {
+      "question": "Сыртқы стильдер файлын қосудың негізгі әдісі.",
+      "options": ["Браузер стилі ретінде", "Ендірілген <style> тегі арқылы", "Импортталған @import ережесі немесе <link> тегі арқылы", "Кіріктірілген style атрибуты арқылы"],
+      "answer": "Импортталған @import ережесі немесе <link> тегі арқылы"
+    },
+    {
+      "question": "Веб-парақшада қолданылатын түстерді кодтаудың негізгі моделі.",
+      "options": ["LED", "RGB", "UBF", "LCD"],
+      "answer": "RGB"
+    },
+    {
+      "question": "Берілген мысалдағы селектордың түрін анықтаңыз.",
+      "code": "#h3 {\n  font-size: 30px;\n}",
+      "options": ["Тег селекторы", "Класс селекторы", "Айди (ID) селекторы", "Атрибут селекторы"],
+      "answer": "Айди (ID) селекторы"
+    },
+    {
+      "question": "Элементтің оң жақ астыңғы бұрышын дөңгелектемейтін қасиетті табыңыз.",
+      "options": ["border-radius: 0 100% 100% 100%;", "border-radius: 100% 0 100% 100%;", "border-radius: 100% 100% 0 100%;", "border-radius: 100% 100% 100% 0;"],
+      "answer": "border-radius: 100% 100% 0 100%;"
+    },
+    {
+      "question": "CSS-те бір селекторға бірдей қасиет бірнеше рет берілсе, қайсысы қолданылады?",
+      "code": ".example {\n  background-color: red;\n  background-color: purple;\n}",
+      "options": ["Ең бірінші жазылғаны", "Ең соңғы жазылғаны", "Екеуі де қолданылмайды", "Қате шығады"],
+      "answer": "Ең соңғы жазылғаны"
+    },
+    {
+      "question": "Үнсіздік бойынша (по умолчанию) `position` қасиеті қандай мәнге ие?",
+      "options": ["static", "absolute", "relative", "fixed"],
+      "answer": "static"
+    },
+    {
+      "question": "Төмендегі кодта қандай CSS қасиеті қолданылмаған?",
+      "code": "<style>\n.red { width: 100px; height: 100px; background-color: purple; }\n.yellow { width: 100px; height: 100px; background-color: violet; }\n</style>",
+      "options": ["color", "background-color", "width", "height"],
+      "answer": "color"
+    },
+    {
+      "question": "`font-weight: normal;` қасиетінің қаріпке әсерін анықтаңыз.",
+      "options": ["Қаріп қалың (семіз) болып шығады", "Қаріп курсивті (көлбеу) болып шығады", "Қаріптің асты сызылады", "Қаріп қарапайым (стандартты) болып шығады"],
+      "answer": "Қаріп қарапайым (стандартты) болып шығады"
+    },
+    {
+      "question": "HTML құжаттағы `id` мәні \"extra\" болатын элементтің шрифт өлшемін `40px`-қа ауыстыратын ережені табыңыз.",
+      "options": ["#extra {font-size: 40px;}", ".extra {font-size: 40px;}", "#extra {text-size: 40px;}", ".extra {text-size: 40px;}"],
+      "answer": "#extra {font-size: 40px;}"
+    },
+    {
+      "question": "HTML құжаттағы барлық элементтің қаріп-түсін көкке ауыстыру үшін қай селекторға стиль беру керек?",
+      "options": ["title", "head", "body", "global-color"],
+      "answer": "body"
+    },
+    {
+      "question": "`width: 200px; height: 100px; border-radius: 100%;` қасиеттері бар блоктың пішіні қандай болады?",
+      "options": ["Шаршы", "Тіктөртбұрыш", "Бұрыштары дөңгелектенген тіктөртбұрыш", "Сопақ (эллипс)"],
+      "answer": "Сопақ (эллипс)"
+    },
+    {
+      "question": "`word` класына жататын элементтердің қаріп өлшемін `15px`-ке, фон түсін жасылға, әріптер ара қашықтығын `10px`-ке ауыстыратын ережені табыңыз.",
+      "options": [".word {size: 15px; color: green; letter-spacing: 10px;}", ".word {font-size: 15px; background-color: green; letter-spacing: 10px;}", ".word {font-size: 15px; background-color: green; word-spacing: 10px;}", ".word {font-size: 15px; color: green; word-spacing: 10px;}"],
+      "answer": ".word {font-size: 15px; background-color: green; letter-spacing: 10px;}"
+    },
+    {
+      "question": "Бірнеше блоктарды қатар орналастыру үшін жиі қолданылатын қасиет.",
+      "options": ["position: flex;", "display: block;", "position: block;", "display: flex;"],
+      "answer": "display: flex;"
+    },
+    {
+      "question": "Бір-бірінің үстіне орналасқан блоктардың қайсысы үстіңгі қабатта болатынын анықтайтын қасиет.",
+      "options": ["z-index", "float", "align", "position"],
+      "answer": "z-index"
+    },
+    {
+      "question": "`float: right;` қасиетінің қызметі қандай?",
+      "options": ["Элементті ортаға туралайды", "Элементті басқа элементтердің оң жағына жанастыра орналастырады", "Элементтің оң жақ шекарасын белгілейді", "Элементті оңға 10px жылжытады"],
+      "answer": "Элементті басқа элементтердің оң жағына жанастыра орналастырады"
+    },
+    {
+      "question": "`main` класының ішіндегі `h1` тегіндегі мәтіннің сөздерін бас әріптен бастап, сары түсті және жартылай мөлдір ететін стильді табыңыз.",
+      "options": ["div h1 {text-transform: uppercase; color: yellow; opacity: 0;}", ".main, h1 {text-transform: lowercase; color: yellow; opacity: 1;}", "main h1 {text-transform: capitalize; color: yellow; opacity: 0.5;}", ".main h1 {text-transform: capitalize; color: yellow; opacity: 0.5;}"],
+      "answer": ".main h1 {text-transform: capitalize; color: yellow; opacity: 0.5;}"
+    }
+  ],
+  "JavaScript": [
+    {
+      "question": "Деректерді браузер консоліне шығаратын функцияны таңдаңыз.",
+      "options": ["console.log()", "document.write()", "alert()", "prompt()"],
+      "answer": "console.log()"
+    },
+    {
+      "question": "Тінтуір меңзерінің элементке жақындауын (наведение) бақылайтын оқиға атрибуты.",
+      "options": ["onclick()", "onkeyup()", "onkeypress()", "onmouseover()"],
+      "answer": "onmouseover()"
+    },
+    {
+      "question": "Айнымалыны жариялауға қолданылмайтын операторды анықтаңыз.",
+      "options": ["var", "let", "const", "variable"],
+      "answer": "variable"
+    },
+    {
+      "question": "JavaScript-тің мүмкіндігін анықтаңыз.",
+      "options": ["Анимациялар жасау", "Батырмаларға реакция қосу", "Қалқымалы терезелерді шығару", "Барлық нұсқалар дұрыс"],
+      "answer": "Барлық нұсқалар дұрыс"
+    },
+    {
+      "question": "\"Жасыңызды енгізіңіз\" деген жазуы және енгізу жолы бар диалогтық терезені шығаратын функцияны анықтаңыз.",
+      "options": ["alert(\"Жасыңызды енгізіңіз\")", "confirm(\"Жасыңызды енгізіңіз\")", "prompt(\"Жасыңызды енгізіңіз\")", "document.write(\"Жасыңызды енгізіңіз\")"],
+      "answer": "prompt(\"Жасыңызды енгізіңіз\")"
+    },
+    {
+      "question": "Батырманы басқанда оның мәтінін \"don't click\" деп өзгерту үшін кодтың дұрыс нұсқасын таңдаңыз.",
+      "code": "function action(but) {\n  // Осы жерге қай код келеді?\n}",
+      "options": ["button(innerhtml) = \"dont click\"", "but.innerHTML = \"don't click\";", "but.innerhtml() = \"don't click\";", "this.innerhtml = \"don't click\";"],
+      "answer": "but.innerHTML = \"don't click\";"
+    },
+    {
+      "question": "Батырманы басқан кезде оның мәтінінің түсі қандай болады?",
+      "code": "function action(button){\n  button.style.cssText = \"color: blue;\";\n  button.style.cssText = \"color: red;\";\n}",
+      "options": ["Көк (blue)", "Қызыл (red)", "Сары (yellow)", "Жасыл (green)"],
+      "answer": "Қызыл (red)"
+    },
+    {
+      "question": "`p` тегінің ішіндегі мәтінді (`qwerty`) қалқымалы терезеге шығару үшін функциядағы кодтың дұрыс нұсқасын таңдаңыз.",
+      "code": "<p class=\"p1\">qwerty</p>\n<script>\n  function action(){\n    // Осы жерге қай код келеді?\n  }\n</script>",
+      "options": ["par=document.querySelector(\".p1\"); alert(par.innerHTML);", "par=document.getElementById(\"p1\"); alert(par.innerHTML);", "p = document.querySelector(\".p1\"); alert(p(innerHTML));", "par = document.getElementById(\"#p\"); alert(par.value);"],
+      "answer": "par=document.querySelector(\".p1\"); alert(par.innerHTML);"
+    },
+    {
+      "question": "Берілген HTML кодтағы элементті және оған тіркелген оқиға атрибутын анықтаңыз.",
+      "code": "<img src=\"img1.jpg\" onmouseout=\"action()\" title=\"photo\">",
+      "options": ["Батырма, тінтуір меңзерінің алшақтауын бақылайтын атрибут", "Сурет, тінтуір меңзерінің жақындауын бақылайтын атрибут", "Сурет, тінтуір меңзерінің алшақтауын бақылайтын атрибут", "Батырма, тінтуір меңзерінің жақындауын бақылайтын атрибут"],
+      "answer": "Сурет, тінтуір меңзерінің алшақтауын бақылайтын атрибут"
+    },
+    {
+      "question": "Берілген HTML кодтағы функцияның аты мен параметрлерін анықтаңыз.",
+      "code": "<img src=\"img1.jpg\" onmouseout=\"action()\" title=\"photo\">",
+      "options": ["action, параметрлері жоқ", "onmouseout, action()", "onmouseout, параметрлері жоқ", "action, src, title, alt"],
+      "answer": "action, параметрлері жоқ"
+    },
+    {
+      "question": "Берілген программалық кодтың логикасын анықтаңыз.",
+      "code": "<button ondblclick=\"action()\">dont click please</button>\n<script>\n  function action(){\n    document.write(\"Informatics\")\n  }\n</script>",
+      "options": ["Батырма басылған кезде, қалқымалы терезеге \"Informatics\" шығару", "Батырма екі рет басылған кезде, консольге \"Informatics\" шығару", "Батырма екі рет басылған кезде, веб-парақшаға \"Informatics\" шығару", "Батырма басылған кезде, веб-парақшаға \"Informatics\" шығару"],
+      "answer": "Батырма екі рет басылған кезде, веб-парақшаға \"Informatics\" шығару"
+    },
+    {
+      "question": "Программалық кодтың нәтижесін анықтаңыз.",
+      "code": "var a = 4;\nvar b = 7;\nprint(a + b);",
+      "options": ["47", "4", "11", "Қате (ReferenceError)"],
+      "answer": "Қате (ReferenceError)"
+    },
+    {
+      "question": "Программалық кодтың нәтижесін анықтаңыз.",
+      "code": "var a = 4;\nvar b = 7 + a;\nalert(a % b);",
+      "options": ["4", "7", "11", "Қате"],
+      "answer": "4"
+    },
+    {
+      "question": "Программалық кодқа 11 саны енгізілсе, нәтижесі қандай болады?",
+      "code": "var a = parseInt(prompt(\"Санды енгізіңіз\"));\nif (a % 2 == 0) {\n    alert(\"Сиқырлы сан\");\n} else {\n    alert(\"Қарапайым сан\");\n}",
+      "options": ["\"Сиқырлы сан\"", "\"Қарапайым сан\"", "Ештене шықпайды", "Қате"],
+      "answer": "\"Қарапайым сан\""
+    },
+    {
+      "question": "Программалық кодтың нәтижесін анықтаңыз.",
+      "code": "var a = -9;\nif (a % 2 != 0 && a < 0) {\n    console.log(4);\n}",
+      "options": ["4", "3", "2", "1"],
+      "answer": "4"
+    },
+    {
+      "question": "Программалық кодқа 14 пен 12 сандары енгізілсе, нәтижесін анықтаңыз. `prompt` мәнді string ретінде қайтарады.",
+      "code": "var age1 = prompt(\"Өз жасыңды енгіз\");\nvar age2 = prompt(\"Ініңнің жасын енгіз\");\nalert(age1 + age2 + \"12\");",
+      "options": ["2612", "38", "1412", "141212"],
+      "answer": "141212"
+    },
+    {
+      "question": "Программалық кодтың нәтижесін анықтаңыз.",
+      "code": "var a = 16;\nvar answer = a**3 - a**0.5 + a++;\nalert(answer);",
+      "options": ["4088", "4110", "4108", "4100"],
+      "answer": "4108"
+    },
+    {
+      "question": "`a`=13 енгізіліп, `confirm` терезесінде \"Отмена\" (false) басылса, нәтиже қандай болады?",
+      "code": "var a = prompt(\"Enter the number\");\nvar b = confirm(\"Are you a programmer?\");\nif (b == true || a > 15) {\n    alert(\"Good\");\n} else if (b == false && a < 15) {\n    alert(\"Bad\");\n}",
+      "options": ["Good", "Ештене шықпайды", "Bad", "Қате"],
+      "answer": "Bad"
+    },
+    {
+      "question": "`a`=3, `b`=-4, `c`=-5 енгізілсе, `cnt` айнымалысының соңғы мәні неге тең?",
+      "code": "var cnt = 0;\nif (a > 0){ cnt++; }\nif (b > 0){ cnt++; }\nif (c > 0){ cnt++; }\nalert(cnt);",
+      "options": ["0", "1", "2", "3"],
+      "answer": "1"
+    },
+    {
+      "question": "Батырманы басқанда абзацтың жаңа мәнін анықтаңыз.",
+      "code": "<p class=\"number\">14</p>\n<script>\n  function action(){\n    var p = document.querySelector(\".number\");\n    p.innerHTML = p.innerHTML + 2;\n  }\n</script>",
+      "options": ["14", "16", "142", "162"],
+      "answer": "142"
+    }
+  ],
+  "Excel": [
+    {
+      "question": "Excel бағдарламасында жоқ ұяшық форматын таңдаңыз.",
+      "options": ["Ақшалық", "Қаржылық", "Экономикалық", "Сандық"],
+      "answer": "Экономикалық"
+    },
+    {
+      "question": "Кестеде `E2:E5` ауқымындағы `2,0`, `3,0`, `2,5`, `0,8` сандары қандай форматта берілген?",
+      "options": ["Бүтін сандар", "Пайыздық", "Сандық", "Күн"],
+      "answer": "Сандық"
+    },
+    {
+      "question": "\"Шартты форматтау\" және \"Функциялар\" жиынтығы сәйкесінше қандай мәзірлерде орналасқан?",
+      "options": ["Кірістіру, Формулалар", "Басты, Көрініс", "Кірістіру, Басты", "Басты, Формулалар"],
+      "answer": "Басты, Формулалар"
+    },
+    {
+      "question": "Көліктердің қозғалтқыш көлемін салыстыратын, жазық бағандардан тұратын диаграмманың түрі.",
+      "options": ["Гистограмма", "Сызықтық", "Аймақтармен", "Бағанды диаграмма (Линейчатая)"],
+      "answer": "Бағанды диаграмма (Линейчатая)"
+    },
+    {
+      "question": "Төмендегі формуланың нәтижесін анықтаңыз.",
+      "code": "=ОКРУГЛ(2,5452;3)+4^2",
+      "options": ["18,540", "18,545", "18,546", "Дұрыс жауабы жоқ"],
+      "answer": "18,545"
+    },
+    {
+      "question": "Кестеде `04.06.2016` күні тұрған ұяшықтың адресін анықтаңыз.",
+      "options": ["C4", "4C", "C5", "Ақпарат жеткіліксіз"],
+      "answer": "C4"
+    },
+    {
+      "question": "`СРЗНАЧ()` (AVERAGE) функциясы қандай категорияға жатады?",
+      "options": ["Логикалық", "Статистикалық", "Мәтіндік", "Математикалық"],
+      "answer": "Статистикалық"
+    },
+    {
+      "question": "Кестедегі бағаларға қолданылған шартты форматтау тәсілдерін анықтаңыз (жасыл-сары-қызыл түстер және бағыттамалар).",
+      "options": ["Гистограммалар, белгішелер жиынтығы", "Белгішелер жиынтығы, ұяшықты ерекшелеу", "Түрлі-түсті шкалалар, белгішелер жиынтығы", "Ұяшықты ерекшелеу, түрлі-түсті шкалалар"],
+      "answer": "Түрлі-түсті шкалалар, белгішелер жиынтығы"
+    },
+    {
+      "question": "`СЧЕТЕСЛИ` (COUNTIF) және `СУММЕСЛИ` (SUMIF) функцияларының категорияларын сәйкесінше анықтаңыз.",
+      "options": ["Логикалық, логикалық", "Статистикалық, математикалық", "Математикалық, статистикалық", "Статистикалық, статистикалық"],
+      "answer": "Статистикалық, математикалық"
+    },
+    {
+      "question": "Кестедегі \"Жалпы\" соманы есептейтін `E11` ұяшығына жазылған формула.",
+      "options": ["=MAKC(E3:E10)", "=СУММ(E3:E10)", "=E3+E4+E5+E6+E7+E8+E9+E10", "=E3*8"],
+      "answer": "=E3+E4+E5+E6+E7+E8+E9+E10"
+    },
+    {
+      "question": "Қызыл фонда, ақ түсті, 45 градусқа бұрылған \"Poco X3\" мәтіні бар ұяшықтың форматталуын сипаттаңыз.",
+      "options": ["Қаріп түсі қызыл, фон ақ, туралану ортаға, 45° сағат тіліне қарсы", "Қаріп түсі ақ, фон қызыл, туралану оңға, 45° сағат тіліне қарсы", "Қаріп түсі қызыл, фон ақ, туралану солға, 45° сағат тілімен", "Қаріп түсі ақ, фон қызыл, туралану ортаға, 45° сағат тіліне қарсы"],
+      "answer": "Қаріп түсі ақ, фон қызыл, туралану ортаға, 45° сағат тіліне қарсы"
+    },
+    {
+      "question": "`a³-b³=(a-b)(a²+ab+b²)` формуласының Excel-дегі дұрыс жазылуын көрсетіңіз (`a`=A1, `b`=B1).",
+      "options": ["=(A1-B1)*(СТЕПЕНЬ(A1:2)+A1*B1+СТЕПЕНЬ(B1:2))", "=(A-B)*(СТЕПЕНЬ(A;2)+AB+СТЕПЕНЬ(B;2))", "=(A1-B1)(СТЕПЕНЬ(A1;2)+(A1)(B1)+СТЕПЕНЬ(B1;2))", "=(A1-B1)*(СТЕПЕНЬ(A1;2)+A1*B1+СТЕПЕНЬ(B1;2))"],
+      "answer": "=(A1-B1)*(СТЕПЕНЬ(A1;2)+A1*B1+СТЕПЕНЬ(B1;2))"
+    },
+    {
+      "question": "Кестедегі `C2` (\"Бағасы\") ұяшығының пішімделуін анықтаңыз.",
+      "options": ["Қаріп қалың, туралануы ортаға, фон түсі жасыл, қаріп түсі қара", "Қаріп курсивті, туралануы солға, фон түсі жасыл, қаріп түсі қара", "Асты сызылған, туралануы оңға, фон түсі қара, қаріп түсі жасыл", "Қаріп қалың, туралануы ортаға, фон түсі қара, қаріп түсі жасыл"],
+      "answer": "Қаріп қалың, туралануы ортаға, фон түсі жасыл, қаріп түсі қара"
+    },
+    {
+      "question": "`ОКРУГЛ()` (ROUND) функциясы неше аргумент қабылдайды?",
+      "options": ["0", "1", "2", "3"],
+      "answer": "2"
+    },
+    {
+      "question": "Кестедегі саны ең төмен тауар \"Куртка\" (25 дана). Оның сомасы (`E5`) қандай формуламен есептелген?",
+      "options": ["=УМНОЖИТЬ(C5:D5)", "=C5*D5", "=C10*D10", "=СУММ(C5;D5)"],
+      "answer": "=C5*D5"
+    },
+    {
+      "question": "Ауқымдағы ұяшықтардың арифметикалық ортасын анықтайтын функция.",
+      "options": ["=СУММ()", "=МАКС()", "=МИН()", "=СРЗНАЧ()"],
+      "answer": "=СРЗНАЧ()"
+    },
+    {
+      "question": "`C1` ұяшығындағы `=A$5+$A3` формуласы `E3` ұяшығына көшірілсе, `E3`-тегі нәтиже қандай болады?",
+      "code": "/*\nКөшірілгендегі формула: =C$5+$A5\nC5 ұяшығының мәні = 6\nA5 ұяшығының мәні = 7\nНәтиже: 6 + 7 = 13\n*/",
+      "options": ["9", "10", "13", "8"],
+      "answer": "13"
+    },
+    {
+      "question": "Суретте көрсетілген диаграммалардың түрлерін анықтаңыз.",
+      "options": ["График және сақиналы", "Нүктелік және дөңгелек", "Нүктелік және сақиналы", "График және дөңгелек"],
+      "answer": "График және сақиналы"
+    },
+    {
+      "question": "Excel программасы, программалық жасақтамалардың қандай категориясына жатады?",
+      "options": ["Базалық программалар", "Жүйелік программалар", "Қолданбалы программалар", "Инструменталды программалар"],
+      "answer": "Қолданбалы программалар"
+    },
+    {
+      "question": "Диаграммадағы көлік атаулары көрсетілген бөліктің атауын анықтаңыз.",
+      "options": ["Диаграмма атауы", "Сүзгілеу мәзірі", "Шартты белгілер", "Легенда"],
+      "answer": "Легенда"
+    }
+  ],
+  "Жад және Компьютер": [
+    {
+      "question": "Ішкі жадтың түрін анықтаңыз.",
+      "options": ["Қатқыл диск", "Оптикалық диск", "Бейнежад", "Флеш жад"],
+      "answer": "Бейнежад"
+    },
+    {
+      "question": "Сыртқы жадтың түрін анықтаңыз.",
+      "options": ["Флешка", "Жедел жад", "Тұрақты жад құрылғысы", "Кэш жады"],
+      "answer": "Флешка"
+    },
+    {
+      "question": "Суретте берілген үш желдеткіші бар құрылғыны (бейнекарта) анықтаңыз.",
+      "options": ["Дыбыстық карта", "Желілік карта", "Бейнекарта", "Аналық тақта"],
+      "answer": "Бейнекарта"
+    },
+    {
+      "question": "Бағдарлауыш (трекбол, тачпад) қандай құрылғы?",
+      "options": ["Ақпаратты шығару құрылғысы", "Ақпаратты енгізу құрылғысы", "Ақпаратты сақтау құрылғысы", "Ақпаратты алмасу құрылғысы"],
+      "answer": "Ақпаратты енгізу құрылғысы"
+    },
+    {
+      "question": "Компьютердің ішкі құрылғыларын тұрақты токпен қамтамасыз ететін құрылғы.",
+      "options": ["Кулер", "Қуат көзі", "Жүйелік блок", "Аналық тақта"],
+      "answer": "Қуат көзі"
+    },
+    {
+      "question": "Ақпаратты (операциялық жүйе, файлдар) ұзақ мерзімге сақтайтын жад.",
+      "options": ["Жедел жад", "Қатқыл диск", "Бейнежад", "Кэш жады"],
+      "answer": "Қатқыл диск"
+    },
+    {
+      "question": "Random Access Memory (RAM) қалай аударылады және қандай қызмет атқарады?",
+      "options": ["Тұрақты жад құрылғысы", "Жедел жадтау құрылғысы", "Қарапайым енгізу-шығару жүйесі", "Кэш жады"],
+      "answer": "Жедел жадтау құрылғысы"
+    },
+    {
+      "question": "Ақпаратты микросхема (чип) түрінде сақтайтын жад түрі.",
+      "options": ["Оптикалық дискілер", "Флеш жады", "Қатқыл диск", "Дискет"],
+      "answer": "Флеш жады"
+    },
+    {
+      "question": "Қайта жазуға мүмкіндігі бар диск форматын таңдаңыз.",
+      "options": ["CD-R", "DVD-RW", "DVD-R", "CD-ROM"],
+      "answer": "DVD-RW"
+    },
+    {
+      "question": "Қатқыл дискінің негізгі мақсаты қандай?",
+      "options": ["Қолданушы файлдары мен операциялық жүйені ұзақ мерзімге сақтау", "BIOS бағдарламасын тұрақты сақтау", "Графикалық ақпаратты қысқа мерзімді сақтау", "BIOS конфигурациясын ұзақ мерзімді сақтау"],
+      "answer": "Қолданушы файлдары мен операциялық жүйені ұзақ мерзімге сақтау"
+    },
+    {
+      "question": "Суретте берілген ұзынша жасыл платада орналасқан микросхемалар (жедел жад) қалай аталады?",
+      "options": ["Кэш жады", "Флеш жадының микросхемалары", "Тұрақты жадтау құрылғысы (ТЖҚ)", "Жедел жадтау құрылғысы (ЖЖҚ)"],
+      "answer": "Жедел жадтау құрылғысы (ЖЖҚ)"
+    },
+    {
+      "question": "Компьютердің сипаттамасына қарай қандай түрі жоқ?",
+      "options": ["Ойынға арналған", "Кеңсеге арналған", "Демалуға арналған", "Дизайнге арналған"],
+      "answer": "Демалуға арналған"
+    },
+    {
+      "question": "\"Теңгерілген конфигурация\" дегеніміз не?",
+      "options": ["Компьютер жұмысына қажетті құрылғылардың ең аз жиынтығы", "Бір компоненттің төмен өнімділігінен басқа компоненттер тиімсіз жұмыс істейтін конфигурация", "Барлық ішкі компоненттердің бірдей өнімділікте таңдалған конфигурациясы", "Компьютер құрылғыларының өнімділігі мен бағасы ескеріліп таңдалған конфигурация"],
+      "answer": "Компьютер құрылғыларының өнімділігі мен бағасы ескеріліп таңдалған конфигурация"
+    },
+    {
+      "question": "Компьютердің негізгі конфигурациясына кіретін құрылғыларды анықтаңыз.",
+      "options": ["Жүйелік блок, сканер, плоттер, тінтуір", "Монитор, жүйелік блок, тінтуір, пернетақта", "Аналық тақта, процессор, принтер, монитор", "Қатқыл диск, жүйелік блок, сканер, құлаққап"],
+      "answer": "Монитор, жүйелік блок, тінтуір, пернетақта"
+    },
+    {
+      "question": "Манипулятор құрылғысын анықтаңыз.",
+      "options": ["Сканер", "Принтер", "Тінтуір", "Процессор"],
+      "answer": "Тінтуір"
+    },
+    {
+      "question": "Суретте берілген желдеткіші бар радиатордың (кулер) мақсаты не?",
+      "options": ["Ақпаратты өңдеу және ұсыну", "Барлық құрылғыларды байланыстыру", "Компьютерді тұрақты токпен қамтамасыз ету", "Ішкі құрылғылардың температурасын төмендету"],
+      "answer": "Ішкі құрылғылардың температурасын төмендету"
+    },
+    {
+      "question": "BIOS бағдарламасының негізгі мақсатын анықтаңыз.",
+      "options": ["Компьютер қосылғанда, құрылғыларды тексеріп, операциялық жүйені іске қосу", "Вирустық бағдарламаларды анықтап емдеу", "Файлдың көлемін кішірейтіп сақтау", "Жаңа программаларды құрастыру"],
+      "answer": "Компьютер қосылғанда, құрылғыларды тексеріп, операциялық жүйені іске қосу"
+    },
+    {
+      "question": "Компьютерлер туралы қандай тұжырым қате?",
+      "options": ["Аналық тақта - компьютердің басты микросхемасы", "Компьютерде бірнеше қатқыл диск бола алмайды", "Кулер процессордың температурасын реттейді", "Процессор ақпаратты өңдейді және басқарады"],
+      "answer": "Компьютерде бірнеше қатқыл диск бола алмайды"
+    },
+    {
+      "question": "Жүйелік блоктың ішіндегі қуат беретін қорапша қалай аталады?",
+      "options": ["Кулер", "Қатқыл диск", "Аналық тақта", "Қуат көзі"],
+      "answer": "Қуат көзі"
+    },
+    {
+      "question": "Бейнекартаның процессоры қалай аталады?",
+      "options": ["CPU", "RAM", "GPU", "VRAM"],
+      "answer": "GPU"
+    }
+  ],
+  "Программа және Процессор": [
+    {
+      "question": "Регистрлер құрамына кірмейтін нұсқаны анықтаңыз.",
+      "options": ["Сумматор регистрі", "Басқару регистрі", "Командалық регистр", "Командалық есептеуіш регистрі"],
+      "answer": "Басқару регистрі"
+    },
+    {
+      "question": "Программаның бір аппараттық платформадан басқасына оңай ауыстырылу мүмкіндігі қай сапа критерийіне жатады?",
+      "options": ["Сенімділік", "Функционалдылық", "Мобильділік", "Сүйемелдеу"],
+      "answer": "Мобильділік"
+    },
+    {
+      "question": "Суретте берілген Avast антивирусы бағдарламалардың қай категориясына жатады?",
+      "options": ["Ортақ мақсаттағы бағдарламалар", "Арнайы мақсаттағы бағдарламалар", "Сервистік (утилиталар) бағдарламалар", "Интеграцияланған программалау ортасы (IDE)"],
+      "answer": "Сервистік (утилиталар) бағдарламалар"
+    },
+    {
+      "question": "Инструменталды бағдарламаларға не жатады?",
+      "options": ["Архивтеу бағдарламалары", "Операциялық жүйелер", "Қарапайым енгізу-шығару жүйесі (BIOS)", "Программалау тілдері"],
+      "answer": "Программалау тілдері"
+    },
+    {
+      "question": "Процессор шиналарының құрамына кірмейтін нұсқаны анықтаңыз.",
+      "options": ["Адрестік шина", "Басқару шинасы", "Деректер шинасы", "Командалық шина"],
+      "answer": "Командалық шина"
+    },
+    {
+      "question": "Фон-Нейман архитектурасының сұлбасына кірмейтін құрылғыны анықтаңыз.",
+      "options": ["Жедел жад", "Арифметикалық-логикалық құрылғы", "Енгізу-шығару құрылғылары", "Жүйелік шина"],
+      "answer": "Жүйелік шина"
+    },
+    {
+      "question": "Белгілі бір мерзімге немесе мүмкіндіктердің бір бөлігін ғана тегін қолдануға рұқсат етілетін программалар.",
+      "options": ["Коммерциялық (Proprietary)", "Шартты-тегін (Shareware)", "Еркін (Freeware)", "Ашық кодты (Open Source)"],
+      "answer": "Шартты-тегін (Shareware)"
+    },
+    {
+      "question": "\"Жадта деректер, адрестер және жүйелік командалар бірге сақталады\" деген пікір Фон-Нейман архитектурасының қай қағидасына сәйкес келеді?",
+      "options": ["Екілік кодтау қағидасы", "Жадтың біркелкілік қағидасы", "Адрестік қағида", "Программалық басқару қағидасы"],
+      "answer": "Жадтың біркелкілік қағидасы"
+    },
+    {
+      "question": "Бірнеше программаны бір мезетте өңдеуге мүмкіндік беретін процессор сипаттамасы.",
+      "options": ["Тактілік жиілік", "Разрядтылық", "Кэш жадының мөлшері", "Ядро саны"],
+      "answer": "Ядро саны"
+    },
+    {
+      "question": "Процессорға қалқымалы үтірі бар сандарды өңдеуге көмектесетін ішкі құрылғы.",
+      "options": ["Регистр", "Шина", "Процессор интерфейсі", "Математикалық сопроцессор"],
+      "answer": "Математикалық сопроцессор"
+    },
+    {
+      "question": "Процессордың аналық тақтаға жалғанатын орны (интерфейсі).",
+      "options": ["USB", "SOCKET", "AGP", "PCI"],
+      "answer": "SOCKET"
+    },
+    {
+      "question": "Герцпен өлшенетін, процессордың бір секундта орындайтын операциялар санын көрсететін сипаттамасы.",
+      "options": ["Тактілік жиілік", "Разрядтылық", "Кэш жадының мөлшері", "Ядро саны"],
+      "answer": "Тактілік жиілік"
+    },
+    {
+      "question": "Жүйелік бағдарламалық жасақтамаға жатпайтын программаны анықтаңыз.",
+      "options": ["Linux", "Microsoft Word", "PyCharm", "Дұрыс жауабы жоқ"],
+      "answer": "Microsoft Word"
+    },
+    {
+      "question": "Өте жылдам, шағын көлемді, процессор жиі қолданатын деректерді сақтайтын уақытша жад.",
+      "options": ["Магниттік диск", "Тұрақты жад", "Кэш жады", "DVD-ROM"],
+      "answer": "Кэш жады"
+    },
+    {
+      "question": "Суретте берілген Windows және Visual Studio Code бағдарламаларының категорияларын сәйкесінше анықтаңыз.",
+      "options": ["Жүйелік, қолданбалы", "Қолданбалы, жүйелік", "Жүйелік, инструменталды", "Қолданбалы, инструменталды"],
+      "answer": "Қолданбалы, инструменталды"
+    },
+    {
+      "question": "Еркін таратылатын (Freeware) бағдарламаға жатпайтын нұсқаны анықтаңыз.",
+      "options": ["Linux", "Microsoft Office", "Google Chrome", "Android"],
+      "answer": "Microsoft Office"
+    },
+    {
+      "question": "Paint бағдарламасы, кәсіби Photoshop бағдарламасынан қандай сапа критерийі бойынша артықшылыққа ие болуы мүмкін?",
+      "options": ["Функционалдылық", "Сенімділік", "Қолданудың қарапайымдылығы (Эргономикалық)", "Дұрыс жауабы жоқ"],
+      "answer": "Қолданудың қарапайымдылығы (Эргономикалық)"
+    },
+    {
+      "question": "Процессордың негізгі есептеу бөлігі қалай аталады?",
+      "options": ["Шина", "Енгізу-шығару порттары", "Процессор интерфейсі", "Ядро"],
+      "answer": "Ядро"
+    },
+    {
+      "question": "Процессордың командаларды тізбектей орындайтындығы Фон-Нейман архитектурасының қай қағидасында жазылған?",
+      "options": ["Екілік кодтау қағидасы", "Жадтың біркелкілік қағидасы", "Адрестік қағида", "Программалық басқару қағидасы"],
+      "answer": "Программалық басқару қағидасы"
+    },
+    {
+      "question": "Суретте берілген Pascal және Android логотиптеріне сәйкес келетін бағдарлама категориялары.",
+      "options": ["Инструменталды, жүйелік", "Жүйелік, инструменталды", "Инструменталды, қолданбалы", "Базалық, инструменталды"],
+      "answer": "Инструменталды, жүйелік"
+    }
+  ],
+  "Желілер": [
+    {
+      "question": "Жергілікті желінің ағылшын тіліндегі аббревиатурасы.",
+      "options": ["Personal Area Network (PAN)", "Local Area Network (LAN)", "Metropolitan Area Network (MAN)", "Global Area Network (GAN)"],
+      "answer": "Local Area Network (LAN)"
+    },
+    {
+      "question": "Бұл топологияда сигнал шеңбер бойымен бір бағытта қозғалады.",
+      "options": ["Шина", "Ұялы", "Сақина", "Ағаш"],
+      "answer": "Сақина"
+    },
+    {
+      "question": "Ұлттық қауіпсіздік комитетінің желісі тиістілігі бойынша қандай желіге жатады?",
+      "options": ["Ведомстволық", "Мемлекеттік", "Әлеуметтік", "Аймақтық"],
+      "answer": "Мемлекеттік"
+    },
+    {
+      "question": "Жылдамдығы ең төмен желілік кабельді атаңыз.",
+      "options": ["Есулі қосақталған (витая пара)", "Коаксиалды", "Оптикалық талшық", "HDMI"],
+      "answer": "Коаксиалды"
+    },
+    {
+      "question": "Пәтер деңгейіндегі желі қалай аталады?",
+      "options": ["Жеке (PAN)", "Жергілікті (LAN)", "Ауқымды (WAN)", "Дүниежүзілік (GAN)"],
+      "answer": "Жеке (PAN)"
+    },
+    {
+      "question": "Желінің өткізу қабілеттілігінің өлшем бірлігі.",
+      "options": ["Мбайт", "Кбит", "Бит/с", "Секунд"],
+      "answer": "Бит/с"
+    },
+    {
+      "question": "Ортасында мыс өткізгіші бар, оқшаулағышпен және металл өрімімен қапталған кабель түрі.",
+      "options": ["Оптикалық талшық", "Телефон торабы", "Есулі қосақталған", "Коаксиалды"],
+      "answer": "Коаксиалды"
+    },
+    {
+      "question": "Желінің сенімділігі дегеніміз не?",
+      "options": ["Ақпаратты айнытпай әрі жоғалтпай беру қабілеті", "Уақыт бірлігі ішінде өтетін ақпарат мөлшері", "Желіге қосымша компьютерлерді жалғау мүмкіндігі", "Ауқымды ақпаратты аз уақыт ішінде беру қабілеті"],
+      "answer": "Ақпаратты айнытпай әрі жоғалтпай беру қабілеті"
+    },
+    {
+      "question": "Деректерді тасымалдау жылдамдығы 1 042 525 бит/с. Осы қосылыс арқылы 20 Мбайт файлды тасымалдауға кететін уақытты секундпен анықтаңыз.",
+      "options": ["262,08 с", "20,12 с", "0,157 с", "160,93 с"],
+      "answer": "160,93 с"
+    },
+    {
+      "question": "Компьютерді желілік картаға қосуға арналған коннекторлары бар желілік сым қалай аталады?",
+      "options": ["Патч-корд", "Желілік интерфейс", "Желілік антенна", "Компьютерлік желі"],
+      "answer": "Патч-корд"
+    },
+    {
+      "question": "Орталық құрылғыға (концентратор немесе коммутатор) барлық компьютерлер қосылатын топологияны анықтаңыз.",
+      "options": ["Иерархия", "Шина", "Жұлдыз", "Ұялы"],
+      "answer": "Жұлдыз"
+    },
+    {
+      "question": "Клиент құрылғының сұраныстарын орындайтын, желідегі ортақ ресурстарды басқаратын компьютер қалай аталады?",
+      "options": ["Сплиттер", "Клиент", "Коммутатор", "Сервер"],
+      "answer": "Сервер"
+    },
+    {
+      "question": "Компьютерлік желі дегеніміз не?",
+      "options": ["Өз ресурстарын басқа құрылғыларға ұсынатын компьютер", "Ақпарат алмасуға арналған байланысқан құрылғылар жиынтығы", "Сигнал тасымалдауға қолданылатын арналар", "Ақпаратты бағыттайтын инфрақұрылымдар"],
+      "answer": "Ақпарат алмасуға арналған байланысқан құрылғылар жиынтығы"
+    },
+    {
+      "question": "Желінің өнімділігі (ауқымды ақпаратты аз уақыт ішінде беру қабілеті) немен сипатталады?",
+      "options": ["Ақпаратты айнытпай беру қабілеті", "Желінің сенімділігі", "Желіге қосымша компьютерлерді жалғау мүмкіндігі", "Желінің өткізу қабілеттілігімен"],
+      "answer": "Желінің өткізу қабілеттілігімен"
+    },
+    {
+      "question": "Деректерді тасымалдау жылдамдығы 4 332 бит/с. Осы қосылыс арқылы 200 Кбайт файлды тасымалдауға кететін уақытты секундпен анықтаңыз.",
+      "options": ["378,21 с", "387,285 с", "0,37 с", "47,28 с"],
+      "answer": "378,21 с"
+    },
+    {
+      "question": "Сымсыз технологияны анықтаңыз.",
+      "options": ["WI-MAX", "Bluetooth", "WI-FI", "Барлығы дұрыс"],
+      "answer": "Барлығы дұрыс"
+    },
+    {
+      "question": "Ақпарат алмасу мақсатында бірнеше бейімдеуішті (адаптер) қолданатын топологияны анықтаңыз.",
+      "options": ["Шина", "Жұлдыз", "Иерархия (Ағаш)", "Сақина"],
+      "answer": "Шина"
+    },
+    {
+      "question": "Деректерді тасымалдау жылдамдығы 140 000 бит/с. Осы қосылыс арқылы 3 минутта тасымалданатын файлдың көлемін битпен тап.",
+      "options": ["25 200 000 бит", "420 000 бит", "25 200 000 байт", "420 000 байт"],
+      "answer": "25 200 000 бит"
+    },
+    {
+      "question": "WI-FI желісі туралы қате тұжырымды анықтаңыз.",
+      "options": ["Сигнал сапасы сыртқы факторлардан нашарлайды", "Сымды желімен салыстырғанда қауіпсіздігі төмен", "Эргономикалығы (ыңғайлылығы) төмен", "Тарату қашықтығы шектеулі"],
+      "answer": "Эргономикалығы (ыңғайлылығы) төмен"
+    },
+    {
+      "question": "Жоғары жылдамдықтағы желінің жылдамдығын анықтаңыз.",
+      "options": ["10 Мбит/с дейін", "100 Мбит/с дейін", "1 Гбит/с-тен жоғары", "10 Гбит/с дейін"],
+      "answer": "1 Гбит/с-тен жоғары"
+    }
+  ],
+  "IP, Бұлтты технологиялар": [
+    {
+      "question": "Толығымен 32 биттен тұратын IP хаттамасының нұсқасы.",
+      "options": ["IPv2", "IPv4", "IPv6", "IPv32"],
+      "answer": "IPv4"
+    },
+    {
+      "question": "Бұлтты технологиялардың артықшылығын атаңыз.",
+      "options": ["Тұрақты интернет байланысының қажеттілігі", "Ұйымдарға тәуелділіктің артуы", "Бірлесе отырып жұмыс атқару мүмкіндігі", "Деректер қауіпсіздігіне қатысты қауіптер"],
+      "answer": "Бірлесе отырып жұмыс атқару мүмкіндігі"
+    },
+    {
+      "question": "Файл тасымалдау хаттамасын (протоколын) көрсетіңіз.",
+      "options": ["SMTP", "FTP", "POP3", "IMAP"],
+      "answer": "FTP"
+    },
+    {
+      "question": "IP адрес құрамындағы желі адресі мен компьютер адресін ажыратуға мүмкіндік беретін технология.",
+      "options": ["Домен", "Статикалық ІР", "DNS сервер", "Желі маскасы"],
+      "answer": "Желі маскасы"
+    },
+    {
+      "question": "`https://www.apple.com` домендік атауындағы үшінші деңгейлі доменді көрсетіңіз.",
+      "options": ["www", "apple", "com", "https"],
+      "answer": "www"
+    },
+    {
+      "question": "Білім беретін ұйымдарға тиесілі әкімшілік домен.",
+      "options": [".org", ".com", ".name", ".edu"],
+      "answer": ".edu"
+    },
+    {
+      "question": "Өзгермейтін, тұрақты IP мекенжай қалай аталады?",
+      "options": ["Статикалық ІР", "Динамикалық ІР", "IPv6", "Сыртқы ІР"],
+      "answer": "Статикалық ІР"
+    },
+    {
+      "question": "Суретте берілген, бірнеше компьютер желісін бір-бірімен байланыстыратын құрылғы (маршрутизатор/роутер).",
+      "options": ["Hub (Концентратор)", "Switch (Коммутатор)", "Бағдарлауыш (Роутер)", "Модем"],
+      "answer": "Бағдарлауыш (Роутер)"
+    },
+    {
+      "question": "Жеке кәсіпорындардың қолданысына арналған бұлттық инфрақұрылым.",
+      "options": ["Жеке бұлттар (Private Cloud)", "Ортақ бұлттар (Community Cloud)", "Қоғамдық бұлттар (Public Cloud)", "Аралас бұлттар (Hybrid Cloud)"],
+      "answer": "Жеке бұлттар (Private Cloud)"
+    },
+    {
+      "question": "Алиге ақшасының кірісі мен шығысына есеп жүргізуге мүмкіндік беретін бұлттық сервис.",
+      "options": ["Google Форма", "Google Күнтізбе", "Google Презентация", "Google Кесте"],
+      "answer": "Google Кесте"
+    },
+    {
+      "question": "Пайдаланушыға дайын виртуалды серверді жалға беретін бұлттық модель (Infrastructure as a Service).",
+      "options": ["SaaS", "PaaS", "IaaS", "CaaS"],
+      "answer": "IaaS"
+    },
+    {
+      "question": "В класындағы IP адресте желі адресіне қанша бит бөлінеді?",
+      "options": ["24 бит", "16 бит", "8 бит", "14 бит"],
+      "answer": "16 бит"
+    },
+    {
+      "question": "Хаттама (протокол) дегеніміз не?",
+      "options": ["Желідегі құрылғыны анықтайтын бірегей мекенжай", "Өзара нүктелермен ажыратылған символдар атауы", "Виртуалды жеке желі", "Желіде ақпарат алмасуға қажетті ережелер жиынтығы"],
+      "answer": "Желіде ақпарат алмасуға қажетті ережелер жиынтығы"
+    },
+    {
+      "question": "Ресей Федерациясының географиялық домені.",
+      "options": [".ru", ".ra", ".rus", ".rs"],
+      "answer": ".ru"
+    },
+    {
+      "question": "НТТР хаттамасының қызметі.",
+      "options": ["Файл тасымалдау", "Электронды поштаны алу", "Гипермәтінді тасымалдау", "Электронды поштаны жіберу"],
+      "answer": "Гипермәтінді тасымалдау"
+    },
+    {
+      "question": "Компьютерді телефон желісіне қосуға арналған құрылғы.",
+      "options": ["Желілік коммутатор", "Желілік концентратор", "Желілік бағдарлауыш", "Желілік модем"],
+      "answer": "Желілік модем"
+    },
+    {
+      "question": "`255.255.255.0` желі маскасы арқылы IP адресте желі бөлігіне неше бит берілетінін анықтаңыз.",
+      "options": ["24", "16", "8", "4"],
+      "answer": "24"
+    },
+    {
+      "question": "IP адрестің С класында бірінші октеттің мәндері қандай аумақты қамтиды?",
+      "options": ["128-191", "224-239", "0-127", "192-223"],
+      "answer": "192-223"
+    },
+    {
+      "question": "Берілген тізімнен желілік хаттаманы анықтаңыз.",
+      "options": ["http", "www", ".com", ".name"],
+      "answer": "http"
+    },
+    {
+      "question": "`192.168.13.12` IP адресі мен `255.255.248.0` желі маскасы берілген. Желі адресін анықтаңыз.",
+      "options": ["192.168.13.0", "192.168.8.0", "192.168.0.0", "192.168.12.0"],
+      "answer": "192.168.8.0"
+    }
+  ]
+}
